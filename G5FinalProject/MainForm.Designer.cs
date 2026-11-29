@@ -30,6 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
             panel2 = new Panel();
+            panel3 = new Panel();
             logout_btn = new Button();
             btn_students = new Button();
             btn_authors = new Button();
@@ -49,8 +50,10 @@
             // 
             // panel2
             // 
+            panel2.AutoScroll = true;
             panel2.BackColor = Color.DarkOliveGreen;
             panel2.BackgroundImage = (Image)resources.GetObject("panel2.BackgroundImage");
+            panel2.Controls.Add(panel3);
             panel2.Controls.Add(logout_btn);
             panel2.Controls.Add(btn_students);
             panel2.Controls.Add(btn_authors);
@@ -62,8 +65,17 @@
             panel2.Dock = DockStyle.Left;
             panel2.Location = new Point(0, 0);
             panel2.Name = "panel2";
-            panel2.Size = new Size(250, 681);
+            panel2.Size = new Size(390, 681);
             panel2.TabIndex = 1;
+            // 
+            // panel3
+            // 
+            panel3.BackColor = Color.Transparent;
+            panel3.Dock = DockStyle.Top;
+            panel3.Location = new Point(0, 610);
+            panel3.Name = "panel3";
+            panel3.Size = new Size(373, 123);
+            panel3.TabIndex = 15;
             // 
             // logout_btn
             // 
@@ -71,14 +83,14 @@
             logout_btn.Dock = DockStyle.Bottom;
             logout_btn.FlatAppearance.BorderSize = 0;
             logout_btn.FlatStyle = FlatStyle.Flat;
-            logout_btn.Font = new Font("Palatino Linotype", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            logout_btn.Font = new Font("Palatino Linotype", 18F, FontStyle.Bold);
             logout_btn.ForeColor = Color.Honeydew;
             logout_btn.Image = (Image)resources.GetObject("logout_btn.Image");
             logout_btn.ImageAlign = ContentAlignment.MiddleLeft;
-            logout_btn.Location = new Point(0, 621);
+            logout_btn.Location = new Point(0, 733);
             logout_btn.Name = "logout_btn";
-            logout_btn.Padding = new Padding(25, 0, 45, 0);
-            logout_btn.Size = new Size(250, 60);
+            logout_btn.Padding = new Padding(25, 0, 145, 0);
+            logout_btn.Size = new Size(373, 80);
             logout_btn.TabIndex = 14;
             logout_btn.Text = "Log Out";
             logout_btn.UseVisualStyleBackColor = false;
@@ -89,14 +101,14 @@
             btn_students.Dock = DockStyle.Top;
             btn_students.FlatAppearance.BorderSize = 0;
             btn_students.FlatStyle = FlatStyle.Flat;
-            btn_students.Font = new Font("Palatino Linotype", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn_students.Font = new Font("Palatino Linotype", 18F, FontStyle.Bold);
             btn_students.ForeColor = Color.Honeydew;
             btn_students.Image = (Image)resources.GetObject("btn_students.Image");
             btn_students.ImageAlign = ContentAlignment.MiddleLeft;
-            btn_students.Location = new Point(0, 400);
+            btn_students.Location = new Point(0, 530);
             btn_students.Name = "btn_students";
-            btn_students.Padding = new Padding(25, 0, 38, 0);
-            btn_students.Size = new Size(250, 60);
+            btn_students.Padding = new Padding(65, 0, 88, 0);
+            btn_students.Size = new Size(373, 80);
             btn_students.TabIndex = 13;
             btn_students.Text = "Students";
             btn_students.UseVisualStyleBackColor = false;
@@ -108,14 +120,14 @@
             btn_authors.Dock = DockStyle.Top;
             btn_authors.FlatAppearance.BorderSize = 0;
             btn_authors.FlatStyle = FlatStyle.Flat;
-            btn_authors.Font = new Font("Palatino Linotype", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn_authors.Font = new Font("Palatino Linotype", 18F, FontStyle.Bold);
             btn_authors.ForeColor = Color.Honeydew;
             btn_authors.Image = (Image)resources.GetObject("btn_authors.Image");
             btn_authors.ImageAlign = ContentAlignment.MiddleLeft;
-            btn_authors.Location = new Point(0, 340);
+            btn_authors.Location = new Point(0, 450);
             btn_authors.Name = "btn_authors";
-            btn_authors.Padding = new Padding(25, 0, 45, 0);
-            btn_authors.Size = new Size(250, 60);
+            btn_authors.Padding = new Padding(65, 0, 97, 0);
+            btn_authors.Size = new Size(373, 80);
             btn_authors.TabIndex = 12;
             btn_authors.Text = "Authors";
             btn_authors.UseVisualStyleBackColor = false;
@@ -127,14 +139,14 @@
             btn_categories.Dock = DockStyle.Top;
             btn_categories.FlatAppearance.BorderSize = 0;
             btn_categories.FlatStyle = FlatStyle.Flat;
-            btn_categories.Font = new Font("Palatino Linotype", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn_categories.Font = new Font("Palatino Linotype", 18F, FontStyle.Bold);
             btn_categories.ForeColor = Color.Honeydew;
             btn_categories.Image = (Image)resources.GetObject("btn_categories.Image");
             btn_categories.ImageAlign = ContentAlignment.MiddleLeft;
-            btn_categories.Location = new Point(0, 280);
+            btn_categories.Location = new Point(0, 370);
             btn_categories.Name = "btn_categories";
-            btn_categories.Padding = new Padding(30, 0, 30, 0);
-            btn_categories.Size = new Size(250, 60);
+            btn_categories.Padding = new Padding(69, 0, 75, 0);
+            btn_categories.Size = new Size(373, 80);
             btn_categories.TabIndex = 11;
             btn_categories.Text = "Categories";
             btn_categories.UseVisualStyleBackColor = false;
@@ -146,14 +158,14 @@
             btn_brrwsretrns.Dock = DockStyle.Top;
             btn_brrwsretrns.FlatAppearance.BorderSize = 0;
             btn_brrwsretrns.FlatStyle = FlatStyle.Flat;
-            btn_brrwsretrns.Font = new Font("Palatino Linotype", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn_brrwsretrns.Font = new Font("Palatino Linotype", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn_brrwsretrns.ForeColor = Color.Honeydew;
             btn_brrwsretrns.Image = (Image)resources.GetObject("btn_brrwsretrns.Image");
             btn_brrwsretrns.ImageAlign = ContentAlignment.MiddleLeft;
-            btn_brrwsretrns.Location = new Point(0, 220);
+            btn_brrwsretrns.Location = new Point(0, 290);
             btn_brrwsretrns.Name = "btn_brrwsretrns";
-            btn_brrwsretrns.Padding = new Padding(25, 0, 21, 0);
-            btn_brrwsretrns.Size = new Size(250, 60);
+            btn_brrwsretrns.Padding = new Padding(65, 0, 69, 0);
+            btn_brrwsretrns.Size = new Size(373, 80);
             btn_brrwsretrns.TabIndex = 10;
             btn_brrwsretrns.Text = "Borrows / Returns";
             btn_brrwsretrns.TextAlign = ContentAlignment.MiddleRight;
@@ -166,14 +178,14 @@
             btn_books.Dock = DockStyle.Top;
             btn_books.FlatAppearance.BorderSize = 0;
             btn_books.FlatStyle = FlatStyle.Flat;
-            btn_books.Font = new Font("Palatino Linotype", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn_books.Font = new Font("Palatino Linotype", 18F, FontStyle.Bold);
             btn_books.ForeColor = Color.Honeydew;
             btn_books.Image = (Image)resources.GetObject("btn_books.Image");
             btn_books.ImageAlign = ContentAlignment.MiddleLeft;
-            btn_books.Location = new Point(0, 160);
+            btn_books.Location = new Point(0, 210);
             btn_books.Name = "btn_books";
-            btn_books.Padding = new Padding(25, 0, 60, 0);
-            btn_books.Size = new Size(250, 60);
+            btn_books.Padding = new Padding(65, 0, 115, 0);
+            btn_books.Size = new Size(373, 80);
             btn_books.TabIndex = 9;
             btn_books.Text = "Books";
             btn_books.UseVisualStyleBackColor = false;
@@ -185,14 +197,14 @@
             btn_dashboard.Dock = DockStyle.Top;
             btn_dashboard.FlatAppearance.BorderSize = 0;
             btn_dashboard.FlatStyle = FlatStyle.Flat;
-            btn_dashboard.Font = new Font("Palatino Linotype", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn_dashboard.Font = new Font("Palatino Linotype", 18F, FontStyle.Bold);
             btn_dashboard.ForeColor = Color.Honeydew;
             btn_dashboard.Image = (Image)resources.GetObject("btn_dashboard.Image");
             btn_dashboard.ImageAlign = ContentAlignment.MiddleLeft;
-            btn_dashboard.Location = new Point(0, 100);
+            btn_dashboard.Location = new Point(0, 130);
             btn_dashboard.Name = "btn_dashboard";
-            btn_dashboard.Padding = new Padding(25, 0, 25, 0);
-            btn_dashboard.Size = new Size(250, 60);
+            btn_dashboard.Padding = new Padding(65, 0, 65, 0);
+            btn_dashboard.Size = new Size(373, 80);
             btn_dashboard.TabIndex = 8;
             btn_dashboard.Text = "Dashboard";
             btn_dashboard.UseVisualStyleBackColor = false;
@@ -207,28 +219,28 @@
             panel1.Dock = DockStyle.Top;
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
-            panel1.Size = new Size(250, 100);
+            panel1.Size = new Size(373, 130);
             panel1.TabIndex = 0;
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Palatino Linotype", 20.25F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
+            label1.Font = new Font("Palatino Linotype", 27.75F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.LightYellow;
-            label1.Location = new Point(73, 22);
+            label1.Location = new Point(92, 24);
             label1.Name = "label1";
-            label1.Size = new Size(115, 35);
+            label1.Size = new Size(155, 49);
             label1.TabIndex = 0;
             label1.Text = "Library ";
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Palatino Linotype", 11.25F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
+            label2.Font = new Font("Palatino Linotype", 18F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.LemonChiffon;
-            label2.Location = new Point(77, 53);
+            label2.Location = new Point(96, 65);
             label2.Name = "label2";
-            label2.Size = new Size(147, 20);
+            label2.Size = new Size(233, 32);
             label2.TabIndex = 2;
             label2.Text = "Management System";
             // 
@@ -236,9 +248,9 @@
             // 
             pictureBox1.BackgroundImageLayout = ImageLayout.Zoom;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(3, 12);
+            pictureBox1.Location = new Point(14, 22);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(78, 76);
+            pictureBox1.Size = new Size(85, 85);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 1;
             pictureBox1.TabStop = false;
@@ -246,10 +258,10 @@
             // UCPanel
             // 
             UCPanel.Dock = DockStyle.Fill;
-            UCPanel.Location = new Point(250, 0);
+            UCPanel.Location = new Point(390, 0);
             UCPanel.Name = "UCPanel";
-            UCPanel.Size = new Size(1014, 681);
-            UCPanel.TabIndex = 0;
+            UCPanel.Size = new Size(874, 681);
+            UCPanel.TabIndex = 2;
             // 
             // MainForm
             // 
@@ -263,6 +275,7 @@
             Name = "MainForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "LMS";
+            WindowState = FormWindowState.Maximized;
             Load += MainForm_Load;
             panel2.ResumeLayout(false);
             panel1.ResumeLayout(false);
@@ -284,7 +297,8 @@
         private PictureBox pictureBox1;
         private Label label1;
         private Label label2;
-        private Panel UCPanel;
         private Button logout_btn;
+        private Panel UCPanel;
+        private Panel panel3;
     }
 }
