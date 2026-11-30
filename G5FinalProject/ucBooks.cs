@@ -13,7 +13,7 @@ namespace G5FinalProject
 {
     public partial class ucBooks : UserControl
     {
-    
+
         public ucBooks()
         {
             InitializeComponent();
@@ -175,7 +175,7 @@ namespace G5FinalProject
                             return;
                         }
 
-                       
+
                         // ISBN validation (10 or 13 digits, allowing hyphens)
                         if (!Regex.IsMatch(ISBNbox.Text.Trim(),
                             @"^(?:\d{9}[\dXx]|\d{13}|\d{1,5}(?:-\d{1,7}){1,4})$"))
@@ -235,5 +235,9 @@ namespace G5FinalProject
             }));
         }
 
+        private void label10_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

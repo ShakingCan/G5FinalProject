@@ -15,7 +15,7 @@ namespace G5FinalProject
 
     public partial class ucAuthors : UserControl
     {
-      
+
         private List<Author> authorList = new List<Author>();
         private List<Author> proxySearch = new List<Author>();
 
@@ -43,12 +43,12 @@ namespace G5FinalProject
                     da.Fill(dt);
                     proxySearch = dt.AsEnumerable()
                      .Select(row => new Author
-                       {
-                     AUTHORIDNO = row.Field<int>("AuthorID"),
-                      FULLNAME = row.Field<string>("AuthorName"),
-                      DATEOFBIRTH = row.Field<DateTime?>("DOB")?.ToString("yyyy-MM-dd") ?? string.Empty,
-                    GENDER = row.Field<string>("Gender")
-                      })
+                     {
+                         AUTHORIDNO = row.Field<int>("AuthorID"),
+                         FULLNAME = row.Field<string>("AuthorName"),
+                         DATEOFBIRTH = row.Field<DateTime?>("DOB")?.ToString("yyyy-MM-dd") ?? string.Empty,
+                         GENDER = row.Field<string>("Gender")
+                     })
                     .ToList();
                     Authorlistview.DataSource = proxySearch;
 
@@ -72,10 +72,10 @@ namespace G5FinalProject
                && Regex.IsMatch(Middlenamebox.Text.Trim(), @"^[A-Za-z]+( [A-Za-z]+){0,2}$")
                && Regex.IsMatch(Lastnamebox.Text.Trim(), @"^[A-Za-z]+( [A-Za-z]+){0,2}$");
                 //bool goodFormat = Regex.IsMatch("^\\d+$",Authoridnobox.Text)&& Regex.IsMatch("^[A-Za-z]+(?:['-][A-Za-z]+)*(?: [A-Za-z]+(?:['-][A-Za-z]+)*){0,2}$", Firstnamebox.Text) && Regex.IsMatch("^[A-Za-z]+(?:['-][A-Za-z]+)*(?: [A-Za-z]+(?:['-][A-Za-z]+)*){0,2}$", Middlenamebox.Text) && Regex.IsMatch("^[A-Za-z]+(?:['-][A-Za-z]+)*(?: [A-Za-z]+(?:['-][A-Za-z]+)*){0,2}$", Lastnamebox.Text);
-                bool fullyFilled =!string.IsNullOrWhiteSpace(Firstnamebox.Text) && !string.IsNullOrWhiteSpace(Middlenamebox.Text) && !string.IsNullOrWhiteSpace(Lastnamebox.Text) && !string.IsNullOrWhiteSpace(Genderbox.Text) && Dateofbirthpicker.Value < DateTime.Today;
+                bool fullyFilled = !string.IsNullOrWhiteSpace(Firstnamebox.Text) && !string.IsNullOrWhiteSpace(Middlenamebox.Text) && !string.IsNullOrWhiteSpace(Lastnamebox.Text) && !string.IsNullOrWhiteSpace(Genderbox.Text) && Dateofbirthpicker.Value < DateTime.Today;
                 if (fullyFilled && goodFormat)
                 {
-                    authorList.Add(new Author( Firstnamebox.Text, Middlenamebox.Text, Lastnamebox.Text, Dateofbirthpicker.Value.ToString("yyyy-MM-dd"), Genderbox.Text));
+                    authorList.Add(new Author(Firstnamebox.Text, Middlenamebox.Text, Lastnamebox.Text, Dateofbirthpicker.Value.ToString("yyyy-MM-dd"), Genderbox.Text));
 
 
                     //Console.WriteLine("Author successfully added to the list");\
@@ -86,8 +86,8 @@ namespace G5FinalProject
                         conn.Open();
                         using (SqlCommand cmd = new SqlCommand(AddQuery, conn))
                         {
-                           
-                            string fullName = Firstnamebox.Text.Trim() + " "+Middlenamebox.Text.Trim() + " "+Lastnamebox.Text.Trim();
+
+                            string fullName = Firstnamebox.Text.Trim() + " " + Middlenamebox.Text.Trim() + " " + Lastnamebox.Text.Trim();
 
                             cmd.Parameters.AddWithValue("@Name", fullName);
                             cmd.Parameters.AddWithValue("@DOB", Dateofbirthpicker.Value.ToString("yyyy-MM-dd"));
@@ -133,7 +133,7 @@ namespace G5FinalProject
             LoadData();
             Authorlistview.DataSource = proxySearch;
             AdjustView();
-         
+
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -147,9 +147,9 @@ namespace G5FinalProject
         {
 
             //Shall be modified and use database
-             Authorlistview.DataSource = null;
+            Authorlistview.DataSource = null;
             List<Author> filtered = new List<Author>();
-            
+
             for (int i = proxySearch.Count() - 1; i >= 0; i--)
             {
                 if (proxySearch[i].FULLNAME.Contains(textBox1.Text))
@@ -167,8 +167,13 @@ namespace G5FinalProject
 
         private void textBox1_Leave(object sender, EventArgs e)
         {
-           
-            
+
+
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
