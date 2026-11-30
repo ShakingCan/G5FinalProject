@@ -186,7 +186,7 @@ namespace G5FinalProject
                         }
 
                         // Available copies validation (whole numbers only)
-                        if (!Regex.IsMatch(Availablecopiesbox.Text.Trim(), @"^\d+$") && Availablecopiesbox.Text == "0")
+                        if (!Regex.IsMatch(Availablecopiesbox.Text.Trim(), @"^\d+$") || Availablecopiesbox.Text == "0")
                         {
                             MessageBox.Show("Available copies must be a valid whole number.",
                                 "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
