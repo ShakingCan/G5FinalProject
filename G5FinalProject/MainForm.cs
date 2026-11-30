@@ -12,12 +12,12 @@ namespace G5FinalProject
     {
         //list for search features and updating in database
 
-        
-        
+
+
         private List<Books> BooksList = new List<Books>();
         private List<BorrowAndReturn> BorrowAndReturnList = new List<BorrowAndReturn>();
         private List<Category> CategoryList = new List<Category>();
-        
+
 
         private bool isClicked;
         public MainForm()
@@ -96,7 +96,7 @@ namespace G5FinalProject
         {
             LoadControl(new ucStudents());
             ChangeBtnColor(btn_students);
-            ResetBtnColor(btn_dashboard, btn_authors, btn_brrwsretrns,btn_categories, btn_books);
+            ResetBtnColor(btn_dashboard, btn_authors, btn_brrwsretrns, btn_categories, btn_books);
 
         }
 
@@ -105,6 +105,17 @@ namespace G5FinalProject
             LoadControl(new ucDashboard());
             ChangeBtnColor(btn_dashboard);
 
+        }
+
+        private void logout_btn_Click(object sender, EventArgs e)
+        {
+            DialogResult = MessageBox.Show("Are you sure you want to log out?", "Warning", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+            if(DialogResult == DialogResult.Yes)
+            {
+                Application.Restart();
+              
+            }
+            
         }
     }
 }

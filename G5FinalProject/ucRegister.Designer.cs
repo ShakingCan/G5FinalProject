@@ -28,90 +28,136 @@
         /// </summary>
         private void InitializeComponent()
         {
-            Registerbtn = new Button();
-            label2 = new Label();
-            Passwordbox = new TextBox();
-            label1 = new Label();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ucRegister));
+            panel1 = new Panel();
+            label4 = new Label();
+            loginbtn = new Button();
             Usernamebox = new TextBox();
-            label3 = new Label();
+            Passwordbox = new TextBox();
+            registerbtn = new Button();
+            pictureBox1 = new PictureBox();
+            panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
-            // Registerbtn
+            // panel1
             // 
-            Registerbtn.Location = new Point(465, 346);
-            Registerbtn.Name = "Registerbtn";
-            Registerbtn.Size = new Size(75, 23);
-            Registerbtn.TabIndex = 9;
-            Registerbtn.Text = "Register";
-            Registerbtn.UseVisualStyleBackColor = true;
-            Registerbtn.Click += Registerbtn_Click;
+            panel1.BackColor = Color.MintCream;
+            panel1.BackgroundImage = (Image)resources.GetObject("panel1.BackgroundImage");
+            panel1.BackgroundImageLayout = ImageLayout.Stretch;
+            panel1.BorderStyle = BorderStyle.Fixed3D;
+            panel1.Controls.Add(label4);
+            panel1.Controls.Add(loginbtn);
+            panel1.Controls.Add(Usernamebox);
+            panel1.Controls.Add(Passwordbox);
+            panel1.Controls.Add(registerbtn);
+            panel1.Controls.Add(pictureBox1);
+            panel1.Dock = DockStyle.Fill;
+            panel1.Location = new Point(0, 0);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(250, 328);
+            panel1.TabIndex = 8;
+            panel1.Paint += panel1_Paint;
             // 
-            // label2
+            // label4
             // 
-            label2.AutoSize = true;
-            label2.Location = new Point(414, 289);
-            label2.Name = "label2";
-            label2.Size = new Size(57, 15);
-            label2.TabIndex = 8;
-            label2.Text = "Password";
+            label4.AutoSize = true;
+            label4.BackColor = Color.Transparent;
+            label4.Font = new Font("Palatino Linotype", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.Olive;
+            label4.Location = new Point(28, 112);
+            label4.Name = "label4";
+            label4.Size = new Size(196, 32);
+            label4.TabIndex = 8;
+            label4.Text = "Register to LMS.";
             // 
-            // Passwordbox
+            // loginbtn
             // 
-            Passwordbox.Location = new Point(414, 307);
-            Passwordbox.Name = "Passwordbox";
-            Passwordbox.Size = new Size(197, 23);
-            Passwordbox.TabIndex = 7;
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Location = new Point(414, 241);
-            label1.Name = "label1";
-            label1.Size = new Size(60, 15);
-            label1.TabIndex = 6;
-            label1.Text = "Username";
+            loginbtn.BackColor = Color.Transparent;
+            loginbtn.FlatAppearance.BorderSize = 0;
+            loginbtn.FlatStyle = FlatStyle.Flat;
+            loginbtn.Font = new Font("Segoe UI", 8F);
+            loginbtn.ForeColor = Color.DarkGoldenrod;
+            loginbtn.Location = new Point(53, 274);
+            loginbtn.Name = "loginbtn";
+            loginbtn.Size = new Size(148, 23);
+            loginbtn.TabIndex = 6;
+            loginbtn.Text = "I already have an account";
+            loginbtn.UseVisualStyleBackColor = false;
+            loginbtn.Click += loginbtn_Click;
             // 
             // Usernamebox
             // 
-            Usernamebox.Location = new Point(414, 259);
+            Usernamebox.BackColor = Color.Honeydew;
+            Usernamebox.BorderStyle = BorderStyle.FixedSingle;
+            Usernamebox.Font = new Font("Segoe UI", 10F);
+            Usernamebox.Location = new Point(46, 157);
             Usernamebox.Name = "Usernamebox";
-            Usernamebox.Size = new Size(197, 23);
-            Usernamebox.TabIndex = 5;
+            Usernamebox.Size = new Size(157, 25);
+            Usernamebox.TabIndex = 0;
+            Usernamebox.Text = "Username...";
             // 
-            // label3
+            // Passwordbox
             // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 13F);
-            label3.Location = new Point(465, 198);
-            label3.Name = "label3";
-            label3.Size = new Size(75, 25);
-            label3.TabIndex = 10;
-            label3.Text = "Register";
+            Passwordbox.BackColor = Color.Honeydew;
+            Passwordbox.BorderStyle = BorderStyle.FixedSingle;
+            Passwordbox.Font = new Font("Segoe UI", 10F);
+            Passwordbox.Location = new Point(46, 192);
+            Passwordbox.Name = "Passwordbox";
+            Passwordbox.Size = new Size(157, 25);
+            Passwordbox.TabIndex = 2;
+            Passwordbox.Text = "Password...";
+            // 
+            // registerbtn
+            // 
+            registerbtn.BackColor = Color.MintCream;
+            registerbtn.FlatAppearance.BorderColor = Color.Olive;
+            registerbtn.FlatAppearance.BorderSize = 2;
+            registerbtn.FlatStyle = FlatStyle.Flat;
+            registerbtn.Font = new Font("Palatino Linotype", 11F, FontStyle.Bold);
+            registerbtn.ForeColor = Color.Olive;
+            registerbtn.Location = new Point(70, 233);
+            registerbtn.Name = "registerbtn";
+            registerbtn.Size = new Size(110, 35);
+            registerbtn.TabIndex = 4;
+            registerbtn.Text = "Register";
+            registerbtn.UseVisualStyleBackColor = false;
+            registerbtn.Click += Registerbtn_Click;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.Transparent;
+            pictureBox1.BackgroundImage = (Image)resources.GetObject("pictureBox1.BackgroundImage");
+            pictureBox1.BackgroundImageLayout = ImageLayout.Stretch;
+            pictureBox1.Location = new Point(67, 5);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(119, 119);
+            pictureBox1.TabIndex = 7;
+            pictureBox1.TabStop = false;
             // 
             // ucRegister
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Honeydew;
-            Controls.Add(label3);
-            Controls.Add(Registerbtn);
-            Controls.Add(label2);
-            Controls.Add(Passwordbox);
-            Controls.Add(label1);
-            Controls.Add(Usernamebox);
+            Controls.Add(panel1);
             Name = "ucRegister";
-            Size = new Size(1025, 611);
+            Size = new Size(250, 328);
+            Load += ucRegister_Load;
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
-            PerformLayout();
         }
 
         #endregion
 
-        private Button Registerbtn;
-        private Label label2;
-        private TextBox Passwordbox;
-        private Label label1;
+        private Panel panel1;
+        private Label label4;
+        private Button loginbtn;
         private TextBox Usernamebox;
-        private Label label3;
+        private TextBox Passwordbox;
+        private Button registerbtn;
+        private PictureBox pictureBox1;
     }
 }

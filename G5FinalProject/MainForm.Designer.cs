@@ -94,6 +94,7 @@
             logout_btn.TabIndex = 14;
             logout_btn.Text = "Log Out";
             logout_btn.UseVisualStyleBackColor = false;
+            logout_btn.Click += logout_btn_Click;
             // 
             // btn_students
             // 
@@ -177,6 +178,7 @@
             btn_books.BackColor = Color.Transparent;
             btn_books.Dock = DockStyle.Top;
             btn_books.FlatAppearance.BorderSize = 0;
+            btn_books.FlatAppearance.MouseOverBackColor = Color.OliveDrab;
             btn_books.FlatStyle = FlatStyle.Flat;
             btn_books.Font = new Font("Palatino Linotype", 18F, FontStyle.Bold);
             btn_books.ForeColor = Color.Honeydew;

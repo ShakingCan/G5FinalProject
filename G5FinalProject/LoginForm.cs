@@ -16,52 +16,23 @@ namespace G5FinalProject
         {
             InitializeComponent();
         }
+ 
 
-
-        public void authorize()
+        private void LoadControl(UserControl control)
         {
+            UCPanel.Controls.Clear();
 
-            string query = "SELECT COUNT(1) FROM UsersTable WHERE Username = @username AND Password = @password";
-
-            using (SqlConnection conn = new SqlConnection(DBConnection.connectionString))
-            {
-                conn.Open();
-                using (SqlCommand cmd = new SqlCommand(query, conn))
-                {
-                    cmd.Parameters.Add("@username", System.Data.SqlDbType.VarChar, 50).Value = Usernamebox.Text;
-                    cmd.Parameters.Add("@password", System.Data.SqlDbType.VarChar, 50).Value = Passwordbox.Text;
-
-                    int matchCount = Convert.ToInt32(cmd.ExecuteScalar());
-
-                    if (matchCount > 0)
-                    {
-                        MessageBox.Show("Login successful");
-                        this.Visible = false;
-                        MainForm mf = new MainForm();
-                        mf.ShowDialog();
-                    }
-                    else
-                    {
-                        MessageBox.Show("Login failed");
-                        return;
-                    }
-                }
-            }
-
-
-
-
-
+            control.Dock = DockStyle.Fill;
+            UCPanel.Controls.Add(control);
+            control.BringToFront();
         }
-
-        private void Loginbtn_Click(object sender, EventArgs e)
+   
+        private void LoginForm_Load(object sender, EventArgs e)
         {
-            authorize();
-        }
+            ucLogin ul = new ucLogin(UCPanel);
+            LoadControl(ul);
+       
 
-        private void button1_Click(object sender, EventArgs e)
-        {
-            ucRegister1.Visible = true;
         }
     }
 }
