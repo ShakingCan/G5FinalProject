@@ -234,10 +234,5 @@ namespace G5FinalProject
                 DataGridView.ClearSelection();
             }));
         }
-
-        private void label10_Click(object sender, EventArgs e)
-        {
-
-        }
     }
 }

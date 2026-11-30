@@ -262,7 +262,7 @@
             label7.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             label7.AutoSize = true;
             label7.Font = new Font("Times New Roman", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label7.ForeColor = Color.Honeydew;
+            label7.ForeColor = Color.Ivory;
             label7.Location = new Point(20, 15);
             label7.Name = "label7";
             label7.Size = new Size(209, 42);
@@ -305,13 +305,13 @@
             // 
             // pictureBox1
             // 
-            pictureBox1.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            pictureBox1.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             pictureBox1.BackgroundImage = (Image)resources.GetObject("pictureBox1.BackgroundImage");
             pictureBox1.BackgroundImageLayout = ImageLayout.Stretch;
             pictureBox1.BorderStyle = BorderStyle.FixedSingle;
             pictureBox1.Location = new Point(-1, 0);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(1482, 155);
+            pictureBox1.Size = new Size(1483, 154);
             pictureBox1.TabIndex = 56;
             pictureBox1.TabStop = false;
             // 
@@ -330,7 +330,7 @@
             label8.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             label8.AutoSize = true;
             label8.Font = new Font("Times New Roman", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label8.ForeColor = Color.Honeydew;
+            label8.ForeColor = Color.Ivory;
             label8.Location = new Point(19, 15);
             label8.Name = "label8";
             label8.Size = new Size(248, 42);
@@ -352,7 +352,7 @@
             label4.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             label4.AutoSize = true;
             label4.Font = new Font("Times New Roman", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.ForeColor = Color.Honeydew;
+            label4.ForeColor = Color.Ivory;
             label4.Location = new Point(19, 15);
             label4.Name = "label4";
             label4.Size = new Size(269, 42);
@@ -363,6 +363,7 @@
             // 
             label9.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             label9.AutoSize = true;
+            label9.BackColor = Color.Transparent;
             label9.Font = new Font("Palatino Linotype", 36F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             label9.ForeColor = Color.DarkOliveGreen;
             label9.Location = new Point(19, 26);
@@ -375,9 +376,10 @@
             // 
             label10.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             label10.AutoSize = true;
+            label10.BackColor = Color.Transparent;
             label10.Font = new Font("Palatino Linotype", 16.2F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             label10.ForeColor = Color.DarkOliveGreen;
-            label10.Location = new Point(23, 93);
+            label10.Location = new Point(23, 90);
             label10.Name = "label10";
             label10.Size = new Size(429, 37);
             label10.TabIndex = 58;
