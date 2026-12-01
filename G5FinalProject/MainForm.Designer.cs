@@ -64,17 +64,19 @@
             panel2.Controls.Add(panel1);
             panel2.Dock = DockStyle.Left;
             panel2.Location = new Point(0, 0);
+            panel2.Margin = new Padding(3, 4, 3, 4);
             panel2.Name = "panel2";
-            panel2.Size = new Size(390, 681);
+            panel2.Size = new Size(446, 908);
             panel2.TabIndex = 1;
             // 
             // panel3
             // 
             panel3.BackColor = Color.Transparent;
             panel3.Dock = DockStyle.Top;
-            panel3.Location = new Point(0, 610);
+            panel3.Location = new Point(0, 815);
+            panel3.Margin = new Padding(3, 4, 3, 4);
             panel3.Name = "panel3";
-            panel3.Size = new Size(373, 123);
+            panel3.Size = new Size(425, 164);
             panel3.TabIndex = 15;
             // 
             // logout_btn
@@ -87,10 +89,11 @@
             logout_btn.ForeColor = Color.Honeydew;
             logout_btn.Image = (Image)resources.GetObject("logout_btn.Image");
             logout_btn.ImageAlign = ContentAlignment.MiddleLeft;
-            logout_btn.Location = new Point(0, 733);
+            logout_btn.Location = new Point(0, 979);
+            logout_btn.Margin = new Padding(3, 4, 3, 4);
             logout_btn.Name = "logout_btn";
-            logout_btn.Padding = new Padding(25, 0, 145, 0);
-            logout_btn.Size = new Size(373, 80);
+            logout_btn.Padding = new Padding(29, 0, 166, 0);
+            logout_btn.Size = new Size(425, 107);
             logout_btn.TabIndex = 14;
             logout_btn.Text = "Log Out";
             logout_btn.UseVisualStyleBackColor = false;
@@ -106,10 +109,11 @@
             btn_students.ForeColor = Color.Honeydew;
             btn_students.Image = (Image)resources.GetObject("btn_students.Image");
             btn_students.ImageAlign = ContentAlignment.MiddleLeft;
-            btn_students.Location = new Point(0, 530);
+            btn_students.Location = new Point(0, 708);
+            btn_students.Margin = new Padding(3, 4, 3, 4);
             btn_students.Name = "btn_students";
-            btn_students.Padding = new Padding(65, 0, 88, 0);
-            btn_students.Size = new Size(373, 80);
+            btn_students.Padding = new Padding(74, 0, 101, 0);
+            btn_students.Size = new Size(425, 107);
             btn_students.TabIndex = 13;
             btn_students.Text = "Students";
             btn_students.UseVisualStyleBackColor = false;
@@ -125,10 +129,11 @@
             btn_authors.ForeColor = Color.Honeydew;
             btn_authors.Image = (Image)resources.GetObject("btn_authors.Image");
             btn_authors.ImageAlign = ContentAlignment.MiddleLeft;
-            btn_authors.Location = new Point(0, 450);
+            btn_authors.Location = new Point(0, 601);
+            btn_authors.Margin = new Padding(3, 4, 3, 4);
             btn_authors.Name = "btn_authors";
-            btn_authors.Padding = new Padding(65, 0, 97, 0);
-            btn_authors.Size = new Size(373, 80);
+            btn_authors.Padding = new Padding(74, 0, 111, 0);
+            btn_authors.Size = new Size(425, 107);
             btn_authors.TabIndex = 12;
             btn_authors.Text = "Authors";
             btn_authors.UseVisualStyleBackColor = false;
@@ -144,10 +149,11 @@
             btn_categories.ForeColor = Color.Honeydew;
             btn_categories.Image = (Image)resources.GetObject("btn_categories.Image");
             btn_categories.ImageAlign = ContentAlignment.MiddleLeft;
-            btn_categories.Location = new Point(0, 370);
+            btn_categories.Location = new Point(0, 494);
+            btn_categories.Margin = new Padding(3, 4, 3, 4);
             btn_categories.Name = "btn_categories";
-            btn_categories.Padding = new Padding(69, 0, 75, 0);
-            btn_categories.Size = new Size(373, 80);
+            btn_categories.Padding = new Padding(79, 0, 86, 0);
+            btn_categories.Size = new Size(425, 107);
             btn_categories.TabIndex = 11;
             btn_categories.Text = "Categories";
             btn_categories.UseVisualStyleBackColor = false;
@@ -163,10 +169,12 @@
             btn_brrwsretrns.ForeColor = Color.Honeydew;
             btn_brrwsretrns.Image = (Image)resources.GetObject("btn_brrwsretrns.Image");
             btn_brrwsretrns.ImageAlign = ContentAlignment.MiddleLeft;
-            btn_brrwsretrns.Location = new Point(0, 290);
+            btn_brrwsretrns.Location = new Point(0, 387);
+            btn_brrwsretrns.Margin = new Padding(3, 4, 3, 4);
             btn_brrwsretrns.Name = "btn_brrwsretrns";
-            btn_brrwsretrns.Padding = new Padding(65, 0, 69, 0);
-            btn_brrwsretrns.Size = new Size(373, 80);
+            btn_brrwsretrns.Padding = new Padding(74, 0, 79, 0);
+            btn_brrwsretrns.RightToLeft = RightToLeft.No;
+            btn_brrwsretrns.Size = new Size(425, 107);
             btn_brrwsretrns.TabIndex = 10;
             btn_brrwsretrns.Text = "Borrows / Returns";
             btn_brrwsretrns.TextAlign = ContentAlignment.MiddleRight;
@@ -184,10 +192,11 @@
             btn_books.ForeColor = Color.Honeydew;
             btn_books.Image = (Image)resources.GetObject("btn_books.Image");
             btn_books.ImageAlign = ContentAlignment.MiddleLeft;
-            btn_books.Location = new Point(0, 210);
+            btn_books.Location = new Point(0, 280);
+            btn_books.Margin = new Padding(3, 4, 3, 4);
             btn_books.Name = "btn_books";
-            btn_books.Padding = new Padding(65, 0, 115, 0);
-            btn_books.Size = new Size(373, 80);
+            btn_books.Padding = new Padding(74, 0, 131, 0);
+            btn_books.Size = new Size(425, 107);
             btn_books.TabIndex = 9;
             btn_books.Text = "Books";
             btn_books.UseVisualStyleBackColor = false;
@@ -203,10 +212,11 @@
             btn_dashboard.ForeColor = Color.Honeydew;
             btn_dashboard.Image = (Image)resources.GetObject("btn_dashboard.Image");
             btn_dashboard.ImageAlign = ContentAlignment.MiddleLeft;
-            btn_dashboard.Location = new Point(0, 130);
+            btn_dashboard.Location = new Point(0, 173);
+            btn_dashboard.Margin = new Padding(3, 4, 3, 4);
             btn_dashboard.Name = "btn_dashboard";
-            btn_dashboard.Padding = new Padding(65, 0, 65, 0);
-            btn_dashboard.Size = new Size(373, 80);
+            btn_dashboard.Padding = new Padding(74, 0, 74, 0);
+            btn_dashboard.Size = new Size(425, 107);
             btn_dashboard.TabIndex = 8;
             btn_dashboard.Text = "Dashboard";
             btn_dashboard.UseVisualStyleBackColor = false;
@@ -220,8 +230,9 @@
             panel1.Controls.Add(pictureBox1);
             panel1.Dock = DockStyle.Top;
             panel1.Location = new Point(0, 0);
+            panel1.Margin = new Padding(3, 4, 3, 4);
             panel1.Name = "panel1";
-            panel1.Size = new Size(373, 130);
+            panel1.Size = new Size(425, 173);
             panel1.TabIndex = 0;
             // 
             // label1
@@ -229,9 +240,9 @@
             label1.AutoSize = true;
             label1.Font = new Font("Palatino Linotype", 27.75F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.LightYellow;
-            label1.Location = new Point(92, 24);
+            label1.Location = new Point(105, 32);
             label1.Name = "label1";
-            label1.Size = new Size(155, 49);
+            label1.Size = new Size(197, 62);
             label1.TabIndex = 0;
             label1.Text = "Library ";
             // 
@@ -240,9 +251,9 @@
             label2.AutoSize = true;
             label2.Font = new Font("Palatino Linotype", 18F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.LemonChiffon;
-            label2.Location = new Point(96, 65);
+            label2.Location = new Point(110, 87);
             label2.Name = "label2";
-            label2.Size = new Size(233, 32);
+            label2.Size = new Size(296, 40);
             label2.TabIndex = 2;
             label2.Text = "Management System";
             // 
@@ -250,9 +261,10 @@
             // 
             pictureBox1.BackgroundImageLayout = ImageLayout.Zoom;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(14, 22);
+            pictureBox1.Location = new Point(3, 29);
+            pictureBox1.Margin = new Padding(3, 4, 3, 4);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(85, 85);
+            pictureBox1.Size = new Size(110, 113);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 1;
             pictureBox1.TabStop = false;
@@ -260,20 +272,22 @@
             // UCPanel
             // 
             UCPanel.Dock = DockStyle.Fill;
-            UCPanel.Location = new Point(390, 0);
+            UCPanel.Location = new Point(446, 0);
+            UCPanel.Margin = new Padding(3, 4, 3, 4);
             UCPanel.Name = "UCPanel";
-            UCPanel.Size = new Size(874, 681);
+            UCPanel.Size = new Size(999, 908);
             UCPanel.TabIndex = 2;
             // 
             // MainForm
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Honeydew;
-            ClientSize = new Size(1264, 681);
+            ClientSize = new Size(1445, 908);
             Controls.Add(UCPanel);
             Controls.Add(panel2);
             Icon = (Icon)resources.GetObject("$this.Icon");
+            Margin = new Padding(3, 4, 3, 4);
             Name = "MainForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "LMS";
