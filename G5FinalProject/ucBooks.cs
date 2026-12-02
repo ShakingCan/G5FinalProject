@@ -65,6 +65,23 @@ namespace G5FinalProject
                 }
                 conn.Close();
             }
+            string load3Query = @"SELECT COUNT(*) FROM Books WHERE Status = 'Damaged';";
+            using (SqlConnection conn = new SqlConnection(DBConnection.connectionString))
+            {
+                conn.Open();
+                using (SqlCommand cmd = new SqlCommand(load3Query, conn))
+                {
+
+
+                    var result = cmd.ExecuteScalar();
+                    SetCOUNT(Convert.ToInt32(result));
+                    total_damaged_count.Text = GetCOUNT().ToString();
+
+
+
+                }
+                conn.Close();
+            }
 
         }
 
@@ -76,10 +93,10 @@ namespace G5FinalProject
             books_data.EnableHeadersVisualStyles = false;
 
             books_data.ColumnHeadersDefaultCellStyle.BackColor =
-                Color.FromArgb(80, 107, 50);
+                Color.White;
 
             books_data.ColumnHeadersDefaultCellStyle.ForeColor =
-                Color.White;
+                Color.OliveDrab;
 
             books_data.ColumnHeadersDefaultCellStyle.SelectionBackColor =
                 Color.FromArgb(80, 107, 50);
@@ -93,7 +110,7 @@ namespace G5FinalProject
 
         public void LoadData()
         {
-            string loadQuery = @"SELECT ISBN, Title, Description, Category, Author, AvailableCopies AS 'Avl Copies', Status FROM Books;";
+            string loadQuery = @"SELECT ISBN, Title, Description, Category, Author, AvailableCopies AS 'Avl Copies', Status, DateAdded FROM Books;";
             string loadCategories = @"SELECT * FROM Category";
             string loadAuthors = @"SELECT * FROM Author";
             books_data.ClearSelection();
@@ -233,6 +250,48 @@ namespace G5FinalProject
                 DataGridView.CurrentCell = null;
                 DataGridView.ClearSelection();
             }));
+        }
+
+        private void panel10_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void books_data_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void SearchBox_TextChanged(object sender, EventArgs e)
+        {
+            string query = @"
+            SELECT ISBN, Title, Description, Category, Author, AvailableCopies AS 'Avl Copies', Status, DateAdded FROM Books
+        WHERE
+            CAST(ISBN AS VARCHAR(50)) LIKE @Search
+            OR Title LIKE @Search
+            OR Description LIKE @Search
+            OR Category LIKE @Search
+            OR Author LIKE @Search
+            OR AvailableCopies LIKE @Search
+            OR Status LIKE @Search
+            OR DateAdded LIKE @Search";
+
+            using (SqlConnection conn = new SqlConnection(DBConnection.connectionString))
+            {
+                using (SqlDataAdapter da = new SqlDataAdapter(query, conn))
+                {
+                    da.SelectCommand.Parameters.AddWithValue(
+                        "@Search", "%" + SearchBox.Text.Trim() + "%"
+                    );
+
+                    DataTable dt = new DataTable();
+                    da.Fill(dt);
+
+                    books_data.DataSource = dt;
+                }
+            }
+            ClearGridSelection(books_data);
+
         }
     }
 }

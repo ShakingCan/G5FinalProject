@@ -102,17 +102,16 @@ namespace G5FinalProject
 
 
                     MessageBox.Show("Author successfully added to the list");
+                    LoadData(); 
+                }
+                else if(Dateofbirthpicker.Value.Date > DateTime.Today || Dateofbirthpicker.Value.Date >= DateTime.Today.AddYears(-5))
+                {
+                    MessageBox.Show("Please select a valid date of birth","Error",MessageBoxButtons.OK, MessageBoxIcon.Error);
+                   
                 }
                 else
                 {
-                    //Console.WriteLine("Please fill up all the fields");
-                    MessageBox.Show("Please fill up all the fields correctly");
-                    if (!goodFormat)
-                        MessageBox.Show("Some inputs were invalid");
-                    else if (!fullyFilled)
-                        MessageBox.Show("Some fields were left empty or the date wasn't properly set");
-
-
+                    MessageBox.Show("Please fill in all fields correctly", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
 
 
@@ -133,6 +132,23 @@ namespace G5FinalProject
             LoadData();
             Authorlistview.DataSource = proxySearch;
             AdjustView();
+            LoadData();
+            Authorlistview.EnableHeadersVisualStyles = false;
+
+            Authorlistview.ColumnHeadersDefaultCellStyle.BackColor =
+                Color.White;
+
+            Authorlistview.ColumnHeadersDefaultCellStyle.ForeColor =
+                Color.OliveDrab;
+
+            Authorlistview.ColumnHeadersDefaultCellStyle.SelectionBackColor =
+                Color.FromArgb(80, 107, 50);
+
+            Authorlistview.ColumnHeadersDefaultCellStyle.SelectionForeColor =
+                Color.MintCream;
+            Authorlistview.ColumnHeadersDefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleCenter;
+        
+
 
         }
 
