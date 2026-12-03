@@ -20,7 +20,7 @@ namespace G5FinalProject
 
         private List<BorrowAndReturn> br = new List<BorrowAndReturn>();
 
-        
+
         DateTime bd;
 
         public void loadMainData()
@@ -42,7 +42,7 @@ namespace G5FinalProject
                          STUDENTIDNO = row.Field<int>("StudentID"),
                          BORROWDATE = row.Field<DateTime?>("BorrowDate")?.ToString("yyyy-MM-dd") ?? string.Empty,
                          RETURNDATE = row.Field<DateTime?>("ReturnDate")?.ToString("yyyy-MM-dd") ?? string.Empty,
-                        
+
                          REMARKSORCOMMENTS = row.Field<String>("Remarks")
 
                      })
@@ -57,30 +57,30 @@ namespace G5FinalProject
 
 
         public void LoadStudentsID()
-         {
-             string loadID = @"SELECT StudentID FROM Students;";
-             using (SqlConnection conn = new SqlConnection(DBConnection.connectionString))
-             {
-                 conn.Open();
-                 using (SqlDataAdapter idapt = new SqlDataAdapter(loadID, conn))
-                 {
+        {
+            string loadID = @"SELECT StudentID FROM Students;";
+            using (SqlConnection conn = new SqlConnection(DBConnection.connectionString))
+            {
+                conn.Open();
+                using (SqlDataAdapter idapt = new SqlDataAdapter(loadID, conn))
+                {
 
-                     DataTable dt = new DataTable();
+                    DataTable dt = new DataTable();
                     idapt.Fill(dt);
-                     sID = dt.AsEnumerable()
-                          .Select(row => new Student
-                          {
-                              STUDENTID = row.Field<int>("StudentID"),
-                              
-                          })
-                    .ToList();
-                    ID = sID.Select(s => s.STUDENTID).ToList();
-                  
-                }
-                 conn.Close();
-             }
+                    sID = dt.AsEnumerable()
+                         .Select(row => new Student
+                         {
+                             STUDENTID = row.Field<int>("StudentID"),
 
-         } 
+                         })
+                   .ToList();
+                    ID = sID.Select(s => s.STUDENTID).ToList();
+
+                }
+                conn.Close();
+            }
+
+        }
         public void LoadBooksISBN()
         {
             string loadISBN = @"SELECT ISBN FROM Books;";
@@ -100,17 +100,17 @@ namespace G5FinalProject
                        })
                     .ToList();
                     ISBN = bISBN.Select(s => s.ISBN1).ToList();
-                    
+
                 }
                 conn.Close();
             }
 
         }
 
-       
+
         public void refreshList()
         {
-            
+
 
             foreach (int id in ID)
             {
@@ -134,7 +134,7 @@ namespace G5FinalProject
 
         private void ucBorrows_Returns_Load(object sender, EventArgs e)
         {
-            
+
             LoadBooksISBN();
             LoadStudentsID();
             refreshList();
@@ -151,13 +151,13 @@ namespace G5FinalProject
                 return;
             }
 
-           
+
             string AddQuery = @"INSERT INTO BorrowsReturns (ISBN , StudentID , BorrowDate )
                         VALUES (@ISBN,@StudentID , @BorrowDate);   ";
             using (SqlConnection conn = new SqlConnection(DBConnection.connectionString))
             {
                 conn.Open();
-              
+
                 using (SqlCommand cmd = new SqlCommand(AddQuery, conn))
                 {
 
@@ -203,7 +203,7 @@ namespace G5FinalProject
                 return;
             }
 
-           
+
             int isbn = Convert.ToInt32(BorrowRecordView.CurrentRow.Cells["ISBN"].Value);
             int studentId = Convert.ToInt32(BorrowRecordView.CurrentRow.Cells["STUDENTIDNO"].Value);
             DateTime Borrowday = Convert.ToDateTime(BorrowRecordView.CurrentRow.Cells["BORROWDATE"].Value);
@@ -218,7 +218,7 @@ namespace G5FinalProject
                 conn.Open();
                 using (SqlCommand cmd = new SqlCommand(updateQuery, conn))
                 {
-                   
+
                     cmd.Parameters.AddWithValue("@ReturnDate", Returndatepicker.Value.ToString("yyyy-MM-dd"));
 
                     cmd.Parameters.AddWithValue("@Remarks", string.IsNullOrWhiteSpace(Remarksbox.Text) ? "n/a" : Remarksbox.Text);
@@ -240,6 +240,11 @@ namespace G5FinalProject
         private void Cancelbtn_Click(object sender, EventArgs e)
         {
             EditPanel.Visible = false;
+        }
+
+        private void EditPanel_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

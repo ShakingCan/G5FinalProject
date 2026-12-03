@@ -173,7 +173,7 @@ namespace G5FinalProject
                 }
 
             }
-            
+
             Studentlistview.DataSource = filtered;
             AdjustView();
 
@@ -184,6 +184,11 @@ namespace G5FinalProject
             Studentlistview.DataSource = null;
             Studentlistview.DataSource = proxySearch;
             AdjustView();
+        }
+
+        private void panel2_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

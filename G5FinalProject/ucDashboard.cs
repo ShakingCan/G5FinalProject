@@ -84,7 +84,7 @@ namespace G5FinalProject
                     proxySearch = dt.AsEnumerable()
                      .Select(row => new Books
                      {
-                         
+
                          TITLE = row.Field<string>("Title"),
                          BRIEFDESCRIPTION = row.Field<string>("Description"),
                          CATEGORY = row.Field<string?>("Category"),
@@ -114,7 +114,7 @@ namespace G5FinalProject
                 {
 
 
-                    var result = cmd.ExecuteScalar(); 
+                    var result = cmd.ExecuteScalar();
                     SetRecentCount(Convert.ToInt32(result));
                     recentlyaddedcount.Text = GetRecentCount().ToString();
 
@@ -125,6 +125,5 @@ namespace G5FinalProject
             }
 
         }
-
     }
 }

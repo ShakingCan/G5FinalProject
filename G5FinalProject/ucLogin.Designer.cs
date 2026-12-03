@@ -54,8 +54,9 @@
             panel1.Controls.Add(pictureBox1);
             panel1.Dock = DockStyle.Fill;
             panel1.Location = new Point(0, 0);
+            panel1.Margin = new Padding(3, 4, 3, 4);
             panel1.Name = "panel1";
-            panel1.Size = new Size(250, 328);
+            panel1.Size = new Size(286, 437);
             panel1.TabIndex = 8;
             // 
             // label4
@@ -64,9 +65,9 @@
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Palatino Linotype", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label4.ForeColor = Color.Olive;
-            label4.Location = new Point(39, 112);
+            label4.Location = new Point(32, 153);
             label4.Name = "label4";
-            label4.Size = new Size(176, 32);
+            label4.Size = new Size(222, 41);
             label4.TabIndex = 8;
             label4.Text = "Log in to LMS.";
             // 
@@ -77,9 +78,10 @@
             registerbtn.FlatStyle = FlatStyle.Flat;
             registerbtn.Font = new Font("Segoe UI", 8F);
             registerbtn.ForeColor = Color.DarkGoldenrod;
-            registerbtn.Location = new Point(55, 274);
+            registerbtn.Location = new Point(63, 365);
+            registerbtn.Margin = new Padding(3, 4, 3, 4);
             registerbtn.Name = "registerbtn";
-            registerbtn.Size = new Size(142, 23);
+            registerbtn.Size = new Size(162, 31);
             registerbtn.TabIndex = 6;
             registerbtn.Text = "I don't have an account";
             registerbtn.UseVisualStyleBackColor = false;
@@ -90,9 +92,10 @@
             Usernamebox.BackColor = Color.Honeydew;
             Usernamebox.BorderStyle = BorderStyle.FixedSingle;
             Usernamebox.Font = new Font("Segoe UI", 10F);
-            Usernamebox.Location = new Point(46, 157);
+            Usernamebox.Location = new Point(53, 209);
+            Usernamebox.Margin = new Padding(3, 4, 3, 4);
             Usernamebox.Name = "Usernamebox";
-            Usernamebox.Size = new Size(157, 25);
+            Usernamebox.Size = new Size(179, 30);
             Usernamebox.TabIndex = 0;
             Usernamebox.Text = "Username...";
             // 
@@ -101,9 +104,10 @@
             Passwordbox.BackColor = Color.Honeydew;
             Passwordbox.BorderStyle = BorderStyle.FixedSingle;
             Passwordbox.Font = new Font("Segoe UI", 10F);
-            Passwordbox.Location = new Point(46, 192);
+            Passwordbox.Location = new Point(53, 256);
+            Passwordbox.Margin = new Padding(3, 4, 3, 4);
             Passwordbox.Name = "Passwordbox";
-            Passwordbox.Size = new Size(157, 25);
+            Passwordbox.Size = new Size(179, 30);
             Passwordbox.TabIndex = 2;
             Passwordbox.Text = "Password...";
             // 
@@ -115,9 +119,10 @@
             Loginbtn.FlatStyle = FlatStyle.Flat;
             Loginbtn.Font = new Font("Palatino Linotype", 11F, FontStyle.Bold);
             Loginbtn.ForeColor = Color.Olive;
-            Loginbtn.Location = new Point(70, 233);
+            Loginbtn.Location = new Point(80, 311);
+            Loginbtn.Margin = new Padding(3, 4, 3, 4);
             Loginbtn.Name = "Loginbtn";
-            Loginbtn.Size = new Size(110, 35);
+            Loginbtn.Size = new Size(126, 47);
             Loginbtn.TabIndex = 4;
             Loginbtn.Text = "Log in";
             Loginbtn.UseVisualStyleBackColor = false;
@@ -128,19 +133,21 @@
             pictureBox1.BackColor = Color.Transparent;
             pictureBox1.BackgroundImage = (Image)resources.GetObject("pictureBox1.BackgroundImage");
             pictureBox1.BackgroundImageLayout = ImageLayout.Stretch;
-            pictureBox1.Location = new Point(67, 5);
+            pictureBox1.Location = new Point(63, 4);
+            pictureBox1.Margin = new Padding(3, 4, 3, 4);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(119, 119);
+            pictureBox1.Size = new Size(150, 159);
             pictureBox1.TabIndex = 7;
             pictureBox1.TabStop = false;
             // 
             // ucLogin
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             Controls.Add(panel1);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "ucLogin";
-            Size = new Size(250, 328);
+            Size = new Size(286, 437);
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();

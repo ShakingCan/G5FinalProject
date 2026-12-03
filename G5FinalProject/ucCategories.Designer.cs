@@ -40,51 +40,74 @@
             label2 = new Label();
             add_btn = new Button();
             category_data = new DataGridView();
+            panel1 = new Panel();
+            pictureBox1 = new PictureBox();
+            panel2 = new Panel();
+            label1 = new Label();
+            label4 = new Label();
+            label10 = new Label();
             ((System.ComponentModel.ISupportInitialize)category_data).BeginInit();
+            panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            panel2.SuspendLayout();
             SuspendLayout();
             // 
             // Categorydescriptionbox
             // 
-            Categorydescriptionbox.Location = new Point(185, 99);
+            Categorydescriptionbox.Font = new Font("Segoe UI", 13.8F);
+            Categorydescriptionbox.Location = new Point(288, 141);
+            Categorydescriptionbox.Margin = new Padding(3, 4, 3, 4);
             Categorydescriptionbox.Name = "Categorydescriptionbox";
-            Categorydescriptionbox.Size = new Size(132, 23);
+            Categorydescriptionbox.Size = new Size(183, 38);
             Categorydescriptionbox.TabIndex = 32;
             // 
             // Categorynamebox
             // 
-            Categorynamebox.Location = new Point(185, 66);
+            Categorynamebox.Font = new Font("Segoe UI", 13.8F);
+            Categorynamebox.Location = new Point(288, 86);
+            Categorynamebox.Margin = new Padding(3, 4, 3, 4);
             Categorynamebox.Name = "Categorynamebox";
-            Categorynamebox.Size = new Size(132, 23);
+            Categorynamebox.Size = new Size(183, 38);
             Categorynamebox.TabIndex = 31;
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 10F);
-            label3.Location = new Point(39, 99);
+            label3.BackColor = Color.Transparent;
+            label3.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold);
+            label3.ForeColor = Color.DarkOliveGreen;
+            label3.Location = new Point(17, 144);
             label3.Name = "label3";
-            label3.Size = new Size(136, 19);
+            label3.Size = new Size(244, 31);
             label3.TabIndex = 29;
-            label3.Text = "Category description";
+            label3.Text = "Category description:";
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Segoe UI", 10F);
-            label2.Location = new Point(39, 66);
+            label2.BackColor = Color.Transparent;
+            label2.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold);
+            label2.ForeColor = Color.DarkOliveGreen;
+            label2.Location = new Point(17, 93);
             label2.Name = "label2";
-            label2.Size = new Size(103, 19);
+            label2.Size = new Size(182, 31);
             label2.TabIndex = 28;
-            label2.Text = "Category name";
+            label2.Text = "Category name:";
             // 
             // add_btn
             // 
-            add_btn.Location = new Point(143, 150);
+            add_btn.BackColor = Color.DarkOliveGreen;
+            add_btn.FlatAppearance.BorderSize = 0;
+            add_btn.FlatStyle = FlatStyle.Flat;
+            add_btn.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            add_btn.ForeColor = Color.Ivory;
+            add_btn.Location = new Point(288, 202);
+            add_btn.Margin = new Padding(3, 4, 3, 4);
             add_btn.Name = "add_btn";
-            add_btn.Size = new Size(75, 23);
+            add_btn.Size = new Size(183, 37);
             add_btn.TabIndex = 33;
             add_btn.Text = "Add";
-            add_btn.UseVisualStyleBackColor = true;
+            add_btn.UseVisualStyleBackColor = false;
             add_btn.Click += add_btn_Click;
             // 
             // category_data
@@ -95,6 +118,7 @@
             category_data.AllowUserToResizeRows = false;
             dataGridViewCellStyle1.BackColor = Color.FromArgb(255, 255, 128);
             category_data.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            category_data.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             category_data.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             category_data.BackgroundColor = Color.Cornsilk;
             category_data.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
@@ -118,7 +142,8 @@
             dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
             category_data.DefaultCellStyle = dataGridViewCellStyle3;
             category_data.GridColor = SystemColors.WindowText;
-            category_data.Location = new Point(364, 64);
+            category_data.Location = new Point(562, 175);
+            category_data.Margin = new Padding(3, 4, 3, 4);
             category_data.MultiSelect = false;
             category_data.Name = "category_data";
             category_data.ReadOnly = true;
@@ -131,6 +156,7 @@
             dataGridViewCellStyle4.WrapMode = DataGridViewTriState.True;
             category_data.RowHeadersDefaultCellStyle = dataGridViewCellStyle4;
             category_data.RowHeadersVisible = false;
+            category_data.RowHeadersWidth = 51;
             category_data.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             dataGridViewCellStyle5.BackColor = Color.Green;
             category_data.RowsDefaultCellStyle = dataGridViewCellStyle5;
@@ -139,25 +165,105 @@
             category_data.ShowCellToolTips = false;
             category_data.ShowEditingIcon = false;
             category_data.ShowRowErrors = false;
-            category_data.Size = new Size(572, 422);
+            category_data.Size = new Size(899, 563);
             category_data.TabIndex = 50;
+            // 
+            // panel1
+            // 
+            panel1.BackColor = Color.Ivory;
+            panel1.BorderStyle = BorderStyle.FixedSingle;
+            panel1.Controls.Add(Categorydescriptionbox);
+            panel1.Controls.Add(label2);
+            panel1.Controls.Add(add_btn);
+            panel1.Controls.Add(label3);
+            panel1.Controls.Add(Categorynamebox);
+            panel1.ForeColor = Color.DarkOliveGreen;
+            panel1.Location = new Point(35, 175);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(501, 261);
+            panel1.TabIndex = 51;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.Transparent;
+            pictureBox1.BackgroundImage = (Image)resources.GetObject("pictureBox1.BackgroundImage");
+            pictureBox1.BackgroundImageLayout = ImageLayout.Stretch;
+            pictureBox1.BorderStyle = BorderStyle.FixedSingle;
+            pictureBox1.Dock = DockStyle.Top;
+            pictureBox1.Location = new Point(0, 0);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(1487, 148);
+            pictureBox1.TabIndex = 60;
+            pictureBox1.TabStop = false;
+            // 
+            // panel2
+            // 
+            panel2.BackColor = Color.DarkOliveGreen;
+            panel2.Controls.Add(label1);
+            panel2.Location = new Point(35, 175);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(501, 67);
+            panel2.TabIndex = 34;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
+            label1.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold);
+            label1.ForeColor = Color.Ivory;
+            label1.Location = new Point(18, 18);
+            label1.Name = "label1";
+            label1.Size = new Size(161, 31);
+            label1.TabIndex = 30;
+            label1.Text = "Add Category";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.BackColor = Color.Beige;
+            label4.Font = new Font("Palatino Linotype", 36F, FontStyle.Bold | FontStyle.Italic);
+            label4.ForeColor = Color.DarkOliveGreen;
+            label4.Location = new Point(19, 14);
+            label4.Name = "label4";
+            label4.Size = new Size(318, 80);
+            label4.TabIndex = 61;
+            label4.Text = "Categories";
+            // 
+            // label10
+            // 
+            label10.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            label10.AutoSize = true;
+            label10.BackColor = Color.Beige;
+            label10.Font = new Font("Palatino Linotype", 16.2F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
+            label10.ForeColor = Color.Olive;
+            label10.Location = new Point(35, 85);
+            label10.Name = "label10";
+            label10.Size = new Size(230, 37);
+            label10.TabIndex = 62;
+            label10.Text = "Create categories";
             // 
             // ucCategories
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Honeydew;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
+            Controls.Add(label4);
+            Controls.Add(label10);
+            Controls.Add(panel2);
+            Controls.Add(pictureBox1);
+            Controls.Add(panel1);
             Controls.Add(category_data);
-            Controls.Add(add_btn);
-            Controls.Add(Categorydescriptionbox);
-            Controls.Add(Categorynamebox);
-            Controls.Add(label3);
-            Controls.Add(label2);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "ucCategories";
-            Size = new Size(1025, 611);
+            Size = new Size(1487, 845);
             ((System.ComponentModel.ISupportInitialize)category_data).EndInit();
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            panel2.ResumeLayout(false);
+            panel2.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -170,5 +276,11 @@
         private Label label2;
         private Button add_btn;
         private DataGridView category_data;
+        private Panel panel1;
+        private PictureBox pictureBox1;
+        private Panel panel2;
+        private Label label1;
+        private Label label4;
+        private Label label10;
     }
 }

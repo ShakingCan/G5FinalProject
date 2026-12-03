@@ -52,7 +52,7 @@ namespace G5FinalProject
                         if (
                             string.IsNullOrWhiteSpace(Categorynamebox.Text) ||
                             string.IsNullOrWhiteSpace(Categorydescriptionbox.Text))
-                    
+
                         {
                             MessageBox.Show("Please fill in all fields.", "Validation Error",
                                 MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -62,7 +62,7 @@ namespace G5FinalProject
                         // SQL Execution
                         cmd.Parameters.AddWithValue("@CategoryName", Categorynamebox.Text.Trim());
                         cmd.Parameters.AddWithValue("@CategoryDesc", Categorydescriptionbox.Text.Trim());
-                   
+
 
                         cmd.ExecuteNonQuery();
 

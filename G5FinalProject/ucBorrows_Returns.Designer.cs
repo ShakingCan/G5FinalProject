@@ -50,19 +50,24 @@
             label10 = new Label();
             label9 = new Label();
             pictureBox1 = new PictureBox();
+            panel2 = new Panel();
+            panel3 = new Panel();
+            label7 = new Label();
             ((System.ComponentModel.ISupportInitialize)BorrowRecordView).BeginInit();
             EditPanel.SuspendLayout();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            panel2.SuspendLayout();
+            panel3.SuspendLayout();
             SuspendLayout();
             // 
             // Remarksbox
             // 
             Remarksbox.Font = new Font("Segoe UI", 18F);
-            Remarksbox.Location = new Point(194, 143);
+            Remarksbox.Location = new Point(181, 144);
             Remarksbox.Margin = new Padding(3, 4, 3, 4);
             Remarksbox.Name = "Remarksbox";
-            Remarksbox.Size = new Size(420, 47);
+            Remarksbox.Size = new Size(477, 47);
             Remarksbox.TabIndex = 43;
             // 
             // label5
@@ -70,7 +75,7 @@
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold);
             label5.ForeColor = Color.DarkOliveGreen;
-            label5.Location = new Point(34, 336);
+            label5.Location = new Point(17, 212);
             label5.Name = "label5";
             label5.Size = new Size(73, 31);
             label5.TabIndex = 36;
@@ -81,7 +86,7 @@
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold);
             label4.ForeColor = Color.DarkOliveGreen;
-            label4.Location = new Point(29, 150);
+            label4.Location = new Point(16, 151);
             label4.Name = "label4";
             label4.Size = new Size(111, 31);
             label4.TabIndex = 35;
@@ -92,7 +97,7 @@
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold);
             label2.ForeColor = Color.DarkOliveGreen;
-            label2.Location = new Point(34, 267);
+            label2.Location = new Point(17, 143);
             label2.Name = "label2";
             label2.Size = new Size(152, 31);
             label2.TabIndex = 33;
@@ -103,7 +108,7 @@
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold);
             label1.ForeColor = Color.DarkOliveGreen;
-            label1.Location = new Point(34, 196);
+            label1.Location = new Point(17, 72);
             label1.Name = "label1";
             label1.Size = new Size(174, 31);
             label1.TabIndex = 32;
@@ -112,7 +117,7 @@
             // Borrowdatepicker
             // 
             Borrowdatepicker.Font = new Font("Segoe UI", 13.8F);
-            Borrowdatepicker.Location = new Point(245, 263);
+            Borrowdatepicker.Location = new Point(228, 139);
             Borrowdatepicker.Margin = new Padding(3, 4, 3, 4);
             Borrowdatepicker.Name = "Borrowdatepicker";
             Borrowdatepicker.Size = new Size(440, 38);
@@ -120,9 +125,10 @@
             // 
             // BorrowRecordView
             // 
-            BorrowRecordView.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            BorrowRecordView.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             BorrowRecordView.BackgroundColor = Color.Ivory;
             BorrowRecordView.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            BorrowRecordView.GridColor = Color.Black;
             BorrowRecordView.Location = new Point(762, 186);
             BorrowRecordView.Margin = new Padding(3, 4, 3, 4);
             BorrowRecordView.Name = "BorrowRecordView";
@@ -135,7 +141,7 @@
             Studentidnobox.DropDownStyle = ComboBoxStyle.DropDownList;
             Studentidnobox.Font = new Font("Segoe UI", 13.8F);
             Studentidnobox.FormattingEnabled = true;
-            Studentidnobox.Location = new Point(245, 192);
+            Studentidnobox.Location = new Point(228, 68);
             Studentidnobox.Margin = new Padding(3, 4, 3, 4);
             Studentidnobox.Name = "Studentidnobox";
             Studentidnobox.Size = new Size(301, 39);
@@ -146,7 +152,7 @@
             ISBNbox.DropDownStyle = ComboBoxStyle.DropDownList;
             ISBNbox.Font = new Font("Segoe UI", 13.8F);
             ISBNbox.FormattingEnabled = true;
-            ISBNbox.Location = new Point(245, 332);
+            ISBNbox.Location = new Point(228, 208);
             ISBNbox.Margin = new Padding(3, 4, 3, 4);
             ISBNbox.Name = "ISBNbox";
             ISBNbox.Size = new Size(301, 39);
@@ -157,7 +163,7 @@
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold);
             label3.ForeColor = Color.DarkOliveGreen;
-            label3.Location = new Point(29, 78);
+            label3.Location = new Point(16, 79);
             label3.Name = "label3";
             label3.Size = new Size(145, 31);
             label3.TabIndex = 34;
@@ -166,10 +172,10 @@
             // Returndatepicker
             // 
             Returndatepicker.Font = new Font("Segoe UI", 18F);
-            Returndatepicker.Location = new Point(194, 70);
+            Returndatepicker.Location = new Point(181, 71);
             Returndatepicker.Margin = new Padding(3, 4, 3, 4);
             Returndatepicker.Name = "Returndatepicker";
-            Returndatepicker.Size = new Size(420, 47);
+            Returndatepicker.Size = new Size(477, 47);
             Returndatepicker.TabIndex = 46;
             // 
             // Addbtn
@@ -179,7 +185,7 @@
             Addbtn.FlatStyle = FlatStyle.Flat;
             Addbtn.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Addbtn.ForeColor = Color.Ivory;
-            Addbtn.Location = new Point(449, 400);
+            Addbtn.Location = new Point(432, 276);
             Addbtn.Margin = new Padding(3, 4, 3, 4);
             Addbtn.Name = "Addbtn";
             Addbtn.Size = new Size(236, 44);
@@ -208,8 +214,8 @@
             // 
             // EditPanel
             // 
-            EditPanel.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             EditPanel.BackColor = Color.Ivory;
+            EditPanel.BorderStyle = BorderStyle.FixedSingle;
             EditPanel.Controls.Add(panel1);
             EditPanel.Controls.Add(Cancelbtn);
             EditPanel.Controls.Add(Applybtn);
@@ -217,12 +223,13 @@
             EditPanel.Controls.Add(label3);
             EditPanel.Controls.Add(label4);
             EditPanel.Controls.Add(Remarksbox);
-            EditPanel.Location = new Point(71, 476);
+            EditPanel.ForeColor = Color.DarkOliveGreen;
+            EditPanel.Location = new Point(35, 558);
             EditPanel.Margin = new Padding(3, 4, 3, 4);
             EditPanel.Name = "EditPanel";
-            EditPanel.Size = new Size(656, 294);
+            EditPanel.Size = new Size(693, 288);
             EditPanel.TabIndex = 52;
-            EditPanel.Visible = false;
+            EditPanel.Paint += EditPanel_Paint;
             // 
             // panel1
             // 
@@ -231,7 +238,7 @@
             panel1.Font = new Font("Segoe UI", 13.8F);
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
-            panel1.Size = new Size(656, 51);
+            panel1.Size = new Size(692, 51);
             panel1.TabIndex = 54;
             // 
             // label6
@@ -239,7 +246,7 @@
             label6.AutoSize = true;
             label6.Font = new Font("Times New Roman", 13.8F, FontStyle.Bold);
             label6.ForeColor = Color.Ivory;
-            label6.Location = new Point(29, 13);
+            label6.Location = new Point(16, 13);
             label6.Name = "label6";
             label6.Size = new Size(322, 25);
             label6.TabIndex = 53;
@@ -253,10 +260,10 @@
             Cancelbtn.FlatStyle = FlatStyle.Flat;
             Cancelbtn.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Cancelbtn.ForeColor = Color.DarkOliveGreen;
-            Cancelbtn.Location = new Point(409, 220);
+            Cancelbtn.Location = new Point(433, 216);
             Cancelbtn.Margin = new Padding(3, 4, 3, 4);
             Cancelbtn.Name = "Cancelbtn";
-            Cancelbtn.Size = new Size(205, 40);
+            Cancelbtn.Size = new Size(225, 40);
             Cancelbtn.TabIndex = 48;
             Cancelbtn.Text = "Cancel";
             Cancelbtn.UseVisualStyleBackColor = false;
@@ -269,10 +276,10 @@
             Applybtn.FlatStyle = FlatStyle.Flat;
             Applybtn.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Applybtn.ForeColor = Color.Ivory;
-            Applybtn.Location = new Point(194, 220);
+            Applybtn.Location = new Point(181, 216);
             Applybtn.Margin = new Padding(3, 4, 3, 4);
             Applybtn.Name = "Applybtn";
-            Applybtn.Size = new Size(203, 40);
+            Applybtn.Size = new Size(226, 40);
             Applybtn.TabIndex = 47;
             Applybtn.Text = "Apply";
             Applybtn.UseVisualStyleBackColor = false;
@@ -317,25 +324,59 @@
             pictureBox1.TabIndex = 59;
             pictureBox1.TabStop = false;
             // 
+            // panel2
+            // 
+            panel2.BackColor = Color.Ivory;
+            panel2.BorderStyle = BorderStyle.FixedSingle;
+            panel2.Controls.Add(panel3);
+            panel2.Controls.Add(label1);
+            panel2.Controls.Add(label2);
+            panel2.Controls.Add(label5);
+            panel2.Controls.Add(Borrowdatepicker);
+            panel2.Controls.Add(Studentidnobox);
+            panel2.Controls.Add(ISBNbox);
+            panel2.Controls.Add(Addbtn);
+            panel2.ForeColor = Color.DarkOliveGreen;
+            panel2.Location = new Point(34, 186);
+            panel2.Margin = new Padding(3, 4, 3, 4);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(693, 342);
+            panel2.TabIndex = 62;
+            // 
+            // panel3
+            // 
+            panel3.BackColor = Color.DarkOliveGreen;
+            panel3.Controls.Add(label7);
+            panel3.Font = new Font("Segoe UI", 13.8F);
+            panel3.Location = new Point(0, 0);
+            panel3.Name = "panel3";
+            panel3.Size = new Size(692, 51);
+            panel3.TabIndex = 54;
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Font = new Font("Times New Roman", 13.8F, FontStyle.Bold);
+            label7.ForeColor = Color.Ivory;
+            label7.Location = new Point(17, 13);
+            label7.Name = "label7";
+            label7.Size = new Size(216, 25);
+            label7.TabIndex = 54;
+            label7.Text = "Add borrow records";
+            // 
             // ucBorrows_Returns
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Beige;
             BackgroundImageLayout = ImageLayout.Stretch;
+            Controls.Add(panel2);
             Controls.Add(label10);
             Controls.Add(label9);
             Controls.Add(pictureBox1);
-            Controls.Add(Borrowdatepicker);
             Controls.Add(EditPanel);
             Controls.Add(editbtn);
-            Controls.Add(Addbtn);
-            Controls.Add(ISBNbox);
-            Controls.Add(Studentidnobox);
             Controls.Add(BorrowRecordView);
-            Controls.Add(label5);
-            Controls.Add(label2);
-            Controls.Add(label1);
             Margin = new Padding(3, 4, 3, 4);
             Name = "ucBorrows_Returns";
             Size = new Size(1498, 921);
@@ -346,6 +387,10 @@
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            panel2.ResumeLayout(false);
+            panel2.PerformLayout();
+            panel3.ResumeLayout(false);
+            panel3.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -372,5 +417,8 @@
         private Label label9;
         private PictureBox pictureBox1;
         private Panel panel1;
+        private Panel panel2;
+        private Panel panel3;
+        private Label label7;
     }
 }

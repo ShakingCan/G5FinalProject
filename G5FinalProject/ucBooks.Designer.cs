@@ -76,7 +76,7 @@
             // Availablecopiesbox
             // 
             Availablecopiesbox.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            Availablecopiesbox.BackColor = Color.MintCream;
+            Availablecopiesbox.BackColor = Color.Ivory;
             Availablecopiesbox.BorderStyle = BorderStyle.FixedSingle;
             Availablecopiesbox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
             Availablecopiesbox.Location = new Point(190, 324);
@@ -88,7 +88,7 @@
             // ISBNbox
             // 
             ISBNbox.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            ISBNbox.BackColor = Color.MintCream;
+            ISBNbox.BackColor = Color.Ivory;
             ISBNbox.BorderStyle = BorderStyle.FixedSingle;
             ISBNbox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
             ISBNbox.Location = new Point(190, 15);
@@ -100,7 +100,7 @@
             // Descriptionbox
             // 
             Descriptionbox.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            Descriptionbox.BackColor = Color.MintCream;
+            Descriptionbox.BackColor = Color.Ivory;
             Descriptionbox.BorderStyle = BorderStyle.FixedSingle;
             Descriptionbox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
             Descriptionbox.Location = new Point(190, 105);
@@ -113,7 +113,7 @@
             // Titlebox
             // 
             Titlebox.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            Titlebox.BackColor = Color.MintCream;
+            Titlebox.BackColor = Color.Ivory;
             Titlebox.BorderStyle = BorderStyle.FixedSingle;
             Titlebox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
             Titlebox.Location = new Point(190, 60);
@@ -219,7 +219,7 @@
             // status_cbox
             // 
             status_cbox.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            status_cbox.BackColor = Color.MintCream;
+            status_cbox.BackColor = Color.Ivory;
             status_cbox.FlatStyle = FlatStyle.System;
             status_cbox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
             status_cbox.ForeColor = Color.Black;
@@ -233,7 +233,7 @@
             // category_cbox
             // 
             category_cbox.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            category_cbox.BackColor = Color.MintCream;
+            category_cbox.BackColor = Color.Ivory;
             category_cbox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
             category_cbox.ForeColor = Color.Black;
             category_cbox.FormattingEnabled = true;
@@ -247,7 +247,7 @@
             // author_cbox
             // 
             author_cbox.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            author_cbox.BackColor = Color.MintCream;
+            author_cbox.BackColor = Color.Ivory;
             author_cbox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
             author_cbox.ForeColor = Color.Black;
             author_cbox.FormattingEnabled = true;
