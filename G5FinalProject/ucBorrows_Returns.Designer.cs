@@ -185,10 +185,10 @@
             Addbtn.FlatStyle = FlatStyle.Flat;
             Addbtn.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Addbtn.ForeColor = Color.Ivory;
-            Addbtn.Location = new Point(432, 276);
+            Addbtn.Location = new Point(455, 276);
             Addbtn.Margin = new Padding(3, 4, 3, 4);
             Addbtn.Name = "Addbtn";
-            Addbtn.Size = new Size(236, 44);
+            Addbtn.Size = new Size(213, 44);
             Addbtn.TabIndex = 50;
             Addbtn.Text = "Add record";
             Addbtn.UseVisualStyleBackColor = false;
