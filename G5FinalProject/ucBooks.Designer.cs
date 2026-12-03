@@ -99,9 +99,10 @@
             Availablecopiesbox.BackColor = Color.MintCream;
             Availablecopiesbox.BorderStyle = BorderStyle.FixedSingle;
             Availablecopiesbox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
-            Availablecopiesbox.Location = new Point(177, 326);
+            Availablecopiesbox.Location = new Point(199, 417);
+            Availablecopiesbox.Margin = new Padding(3, 4, 3, 4);
             Availablecopiesbox.Name = "Availablecopiesbox";
-            Availablecopiesbox.Size = new Size(321, 29);
+            Availablecopiesbox.Size = new Size(367, 34);
             Availablecopiesbox.TabIndex = 43;
             // 
             // ISBNbox
@@ -110,9 +111,10 @@
             ISBNbox.BackColor = Color.MintCream;
             ISBNbox.BorderStyle = BorderStyle.FixedSingle;
             ISBNbox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
-            ISBNbox.Location = new Point(177, 94);
+            ISBNbox.Location = new Point(199, 107);
+            ISBNbox.Margin = new Padding(3, 4, 3, 4);
             ISBNbox.Name = "ISBNbox";
-            ISBNbox.Size = new Size(321, 29);
+            ISBNbox.Size = new Size(367, 34);
             ISBNbox.TabIndex = 40;
             // 
             // Descriptionbox
@@ -121,10 +123,11 @@
             Descriptionbox.BackColor = Color.MintCream;
             Descriptionbox.BorderStyle = BorderStyle.FixedSingle;
             Descriptionbox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
-            Descriptionbox.Location = new Point(177, 162);
+            Descriptionbox.Location = new Point(199, 198);
+            Descriptionbox.Margin = new Padding(3, 4, 3, 4);
             Descriptionbox.Multiline = true;
             Descriptionbox.Name = "Descriptionbox";
-            Descriptionbox.Size = new Size(321, 80);
+            Descriptionbox.Size = new Size(367, 106);
             Descriptionbox.TabIndex = 39;
             // 
             // Titlebox
@@ -133,9 +136,10 @@
             Titlebox.BackColor = Color.MintCream;
             Titlebox.BorderStyle = BorderStyle.FixedSingle;
             Titlebox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
-            Titlebox.Location = new Point(177, 128);
+            Titlebox.Location = new Point(199, 153);
+            Titlebox.Margin = new Padding(3, 4, 3, 4);
             Titlebox.Name = "Titlebox";
-            Titlebox.Size = new Size(321, 29);
+            Titlebox.Size = new Size(367, 34);
             Titlebox.TabIndex = 38;
             // 
             // label7
@@ -143,9 +147,9 @@
             label7.AutoSize = true;
             label7.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold);
             label7.ForeColor = Color.DarkOliveGreen;
-            label7.Location = new Point(75, 362);
+            label7.Location = new Point(83, 465);
             label7.Name = "label7";
-            label7.Size = new Size(72, 25);
+            label7.Size = new Size(90, 32);
             label7.TabIndex = 37;
             label7.Text = "Status:";
             // 
@@ -154,9 +158,9 @@
             label6.AutoSize = true;
             label6.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold);
             label6.ForeColor = Color.DarkOliveGreen;
-            label6.Location = new Point(33, 326);
+            label6.Location = new Point(35, 417);
             label6.Name = "label6";
-            label6.Size = new Size(114, 25);
+            label6.Size = new Size(147, 32);
             label6.TabIndex = 36;
             label6.Text = "Avl. Copies:";
             // 
@@ -165,9 +169,9 @@
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold);
             label5.ForeColor = Color.DarkOliveGreen;
-            label5.Location = new Point(66, 287);
+            label5.Location = new Point(72, 365);
             label5.Name = "label5";
-            label5.Size = new Size(81, 25);
+            label5.Size = new Size(102, 32);
             label5.TabIndex = 35;
             label5.Text = "Author:";
             // 
@@ -176,9 +180,9 @@
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold);
             label4.ForeColor = Color.DarkOliveGreen;
-            label4.Location = new Point(48, 252);
+            label4.Location = new Point(52, 318);
             label4.Name = "label4";
-            label4.Size = new Size(99, 25);
+            label4.Size = new Size(125, 32);
             label4.TabIndex = 34;
             label4.Text = "Category:";
             // 
@@ -187,9 +191,9 @@
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.DarkOliveGreen;
-            label3.Location = new Point(91, 93);
+            label3.Location = new Point(101, 106);
             label3.Name = "label3";
-            label3.Size = new Size(61, 25);
+            label3.Size = new Size(76, 32);
             label3.TabIndex = 33;
             label3.Text = "ISBN:";
             // 
@@ -198,9 +202,9 @@
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold);
             label2.ForeColor = Color.DarkOliveGreen;
-            label2.Location = new Point(33, 163);
+            label2.Location = new Point(35, 199);
             label2.Name = "label2";
-            label2.Size = new Size(119, 25);
+            label2.Size = new Size(153, 32);
             label2.TabIndex = 32;
             label2.Text = "Description:";
             // 
@@ -209,9 +213,9 @@
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold);
             label1.ForeColor = Color.DarkOliveGreen;
-            label1.Location = new Point(97, 128);
+            label1.Location = new Point(108, 153);
             label1.Name = "label1";
-            label1.Size = new Size(55, 25);
+            label1.Size = new Size(71, 32);
             label1.TabIndex = 31;
             label1.Text = "Title:";
             // 
@@ -220,11 +224,12 @@
             Addbtn.BackColor = Color.DarkOliveGreen;
             Addbtn.FlatAppearance.BorderSize = 2;
             Addbtn.FlatStyle = FlatStyle.Flat;
-            Addbtn.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            Addbtn.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold);
             Addbtn.ForeColor = Color.Ivory;
-            Addbtn.Location = new Point(129, 461);
+            Addbtn.Location = new Point(257, 531);
+            Addbtn.Margin = new Padding(3, 4, 3, 4);
             Addbtn.Name = "Addbtn";
-            Addbtn.Size = new Size(262, 44);
+            Addbtn.Size = new Size(152, 42);
             Addbtn.TabIndex = 45;
             Addbtn.Text = "Add";
             Addbtn.UseVisualStyleBackColor = false;
@@ -238,9 +243,10 @@
             status_cbox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
             status_cbox.ForeColor = Color.Black;
             status_cbox.FormattingEnabled = true;
-            status_cbox.Location = new Point(177, 362);
+            status_cbox.Location = new Point(199, 465);
+            status_cbox.Margin = new Padding(3, 4, 3, 4);
             status_cbox.Name = "status_cbox";
-            status_cbox.Size = new Size(321, 29);
+            status_cbox.Size = new Size(366, 36);
             status_cbox.TabIndex = 46;
             // 
             // category_cbox
@@ -250,9 +256,10 @@
             category_cbox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
             category_cbox.ForeColor = Color.Black;
             category_cbox.FormattingEnabled = true;
-            category_cbox.Location = new Point(177, 252);
+            category_cbox.Location = new Point(199, 318);
+            category_cbox.Margin = new Padding(3, 4, 3, 4);
             category_cbox.Name = "category_cbox";
-            category_cbox.Size = new Size(321, 29);
+            category_cbox.Size = new Size(366, 36);
             category_cbox.TabIndex = 47;
             category_cbox.Text = "Select category...";
             // 
@@ -263,9 +270,10 @@
             author_cbox.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
             author_cbox.ForeColor = Color.Black;
             author_cbox.FormattingEnabled = true;
-            author_cbox.Location = new Point(177, 287);
+            author_cbox.Location = new Point(199, 365);
+            author_cbox.Margin = new Padding(3, 4, 3, 4);
             author_cbox.Name = "author_cbox";
-            author_cbox.Size = new Size(321, 29);
+            author_cbox.Size = new Size(366, 36);
             author_cbox.TabIndex = 48;
             author_cbox.Text = "Select author...";
             // 
@@ -291,9 +299,10 @@
             panel1.Controls.Add(label3);
             panel1.Controls.Add(label2);
             panel1.Controls.Add(label1);
-            panel1.Location = new Point(17, 238);
+            panel1.Location = new Point(19, 317);
+            panel1.Margin = new Padding(3, 4, 3, 4);
             panel1.Name = "panel1";
-            panel1.Size = new Size(531, 733);
+            panel1.Size = new Size(607, 621);
             panel1.TabIndex = 51;
             panel1.Paint += panel1_Paint;
             // 
@@ -304,9 +313,8 @@
             panel9.Controls.Add(label15);
             panel9.Dock = DockStyle.Top;
             panel9.Location = new Point(0, 0);
-            panel9.Margin = new Padding(3, 2, 3, 2);
             panel9.Name = "panel9";
-            panel9.Size = new Size(529, 54);
+            panel9.Size = new Size(605, 71);
             panel9.TabIndex = 68;
             // 
             // label15
@@ -315,9 +323,9 @@
             label15.AutoSize = true;
             label15.Font = new Font("Times New Roman", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label15.ForeColor = Color.Ivory;
-            label15.Location = new Point(17, 7);
+            label15.Location = new Point(19, 9);
             label15.Name = "label15";
-            label15.Size = new Size(142, 35);
+            label15.Size = new Size(172, 42);
             label15.TabIndex = 52;
             label15.Text = "Book Info";
             // 
@@ -326,11 +334,12 @@
             button2.BackColor = Color.DarkOliveGreen;
             button2.FlatAppearance.BorderSize = 2;
             button2.FlatStyle = FlatStyle.Flat;
-            button2.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button2.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold);
             button2.ForeColor = Color.Ivory;
-            button2.Location = new Point(129, 563);
+            button2.Location = new Point(99, 531);
+            button2.Margin = new Padding(3, 4, 3, 4);
             button2.Name = "button2";
-            button2.Size = new Size(262, 44);
+            button2.Size = new Size(152, 42);
             button2.TabIndex = 51;
             button2.Text = "Delete";
             button2.UseVisualStyleBackColor = false;
@@ -340,11 +349,12 @@
             button1.BackColor = Color.DarkOliveGreen;
             button1.FlatAppearance.BorderSize = 2;
             button1.FlatStyle = FlatStyle.Flat;
-            button1.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button1.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold);
             button1.ForeColor = Color.Ivory;
-            button1.Location = new Point(129, 512);
+            button1.Location = new Point(415, 531);
+            button1.Margin = new Padding(3, 4, 3, 4);
             button1.Name = "button1";
-            button1.Size = new Size(262, 44);
+            button1.Size = new Size(152, 42);
             button1.TabIndex = 50;
             button1.Text = "Edit";
             button1.UseVisualStyleBackColor = false;
@@ -353,9 +363,10 @@
             // 
             panel3.BackColor = Color.DarkOliveGreen;
             panel3.Controls.Add(panel4);
-            panel3.Location = new Point(17, 129);
+            panel3.Location = new Point(19, 172);
+            panel3.Margin = new Padding(3, 4, 3, 4);
             panel3.Name = "panel3";
-            panel3.Size = new Size(485, 98);
+            panel3.Size = new Size(554, 131);
             panel3.TabIndex = 53;
             // 
             // panel4
@@ -364,9 +375,10 @@
             panel4.BackColor = Color.Ivory;
             panel4.Controls.Add(label10);
             panel4.Controls.Add(total_books_count);
-            panel4.Location = new Point(13, 9);
+            panel4.Location = new Point(15, 12);
+            panel4.Margin = new Padding(3, 4, 3, 4);
             panel4.Name = "panel4";
-            panel4.Size = new Size(462, 78);
+            panel4.Size = new Size(528, 104);
             panel4.TabIndex = 0;
             // 
             // label10
@@ -374,9 +386,9 @@
             label10.AutoSize = true;
             label10.Font = new Font("Palatino Linotype", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label10.ForeColor = Color.DarkOliveGreen;
-            label10.Location = new Point(24, 25);
+            label10.Location = new Point(27, 33);
             label10.Name = "label10";
-            label10.Size = new Size(133, 29);
+            label10.Size = new Size(171, 38);
             label10.TabIndex = 50;
             label10.Text = "Total Books";
             // 
@@ -386,10 +398,10 @@
             total_books_count.BackColor = Color.Transparent;
             total_books_count.Font = new Font("Palatino Linotype", 30F, FontStyle.Bold);
             total_books_count.ForeColor = Color.DarkOliveGreen;
-            total_books_count.Location = new Point(364, 10);
+            total_books_count.Location = new Point(416, 13);
             total_books_count.Name = "total_books_count";
             total_books_count.RightToLeft = RightToLeft.No;
-            total_books_count.Size = new Size(44, 55);
+            total_books_count.Size = new Size(54, 67);
             total_books_count.TabIndex = 51;
             total_books_count.Text = "0";
             total_books_count.TextAlign = ContentAlignment.MiddleCenter;
@@ -398,9 +410,10 @@
             // 
             panel5.BackColor = Color.DarkOliveGreen;
             panel5.Controls.Add(panel6);
-            panel5.Location = new Point(512, 129);
+            panel5.Location = new Point(585, 172);
+            panel5.Margin = new Padding(3, 4, 3, 4);
             panel5.Name = "panel5";
-            panel5.Size = new Size(485, 98);
+            panel5.Size = new Size(554, 131);
             panel5.TabIndex = 54;
             // 
             // panel6
@@ -409,9 +422,10 @@
             panel6.BackColor = Color.Ivory;
             panel6.Controls.Add(total_copies_count);
             panel6.Controls.Add(label12);
-            panel6.Location = new Point(12, 9);
+            panel6.Location = new Point(14, 12);
+            panel6.Margin = new Padding(3, 4, 3, 4);
             panel6.Name = "panel6";
-            panel6.Size = new Size(462, 78);
+            panel6.Size = new Size(528, 104);
             panel6.TabIndex = 0;
             // 
             // total_copies_count
@@ -419,10 +433,10 @@
             total_copies_count.AutoSize = true;
             total_copies_count.Font = new Font("Palatino Linotype", 28.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             total_copies_count.ForeColor = Color.DarkOliveGreen;
-            total_copies_count.Location = new Point(360, 14);
+            total_copies_count.Location = new Point(411, 19);
             total_copies_count.Name = "total_copies_count";
             total_copies_count.RightToLeft = RightToLeft.No;
-            total_copies_count.Size = new Size(41, 51);
+            total_copies_count.Size = new Size(51, 63);
             total_copies_count.TabIndex = 51;
             total_copies_count.Text = "0";
             total_copies_count.TextAlign = ContentAlignment.MiddleCenter;
@@ -432,9 +446,9 @@
             label12.AutoSize = true;
             label12.Font = new Font("Palatino Linotype", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label12.ForeColor = Color.DarkOliveGreen;
-            label12.Location = new Point(22, 25);
+            label12.Location = new Point(25, 33);
             label12.Name = "label12";
-            label12.Size = new Size(154, 29);
+            label12.Size = new Size(195, 38);
             label12.TabIndex = 50;
             label12.Text = "Out of Copies";
             // 
@@ -445,9 +459,9 @@
             label11.BackColor = Color.Beige;
             label11.Font = new Font("Palatino Linotype", 16.2F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             label11.ForeColor = Color.Olive;
-            label11.Location = new Point(20, 68);
+            label11.Location = new Point(23, 91);
             label11.Name = "label11";
-            label11.Size = new Size(317, 29);
+            label11.Size = new Size(406, 37);
             label11.TabIndex = 61;
             label11.Text = "Manage and view book records";
             // 
@@ -458,9 +472,9 @@
             label13.BackColor = Color.Beige;
             label13.Font = new Font("Palatino Linotype", 36F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             label13.ForeColor = Color.DarkOliveGreen;
-            label13.Location = new Point(17, 17);
+            label13.Location = new Point(19, 23);
             label13.Name = "label13";
-            label13.Size = new Size(161, 63);
+            label13.Size = new Size(200, 80);
             label13.TabIndex = 60;
             label13.Text = "Books";
             // 
@@ -469,9 +483,10 @@
             panel2.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             panel2.BackColor = Color.DarkOliveGreen;
             panel2.Controls.Add(panel7);
-            panel2.Location = new Point(1009, 129);
+            panel2.Location = new Point(1153, 172);
+            panel2.Margin = new Padding(3, 4, 3, 4);
             panel2.Name = "panel2";
-            panel2.Size = new Size(485, 98);
+            panel2.Size = new Size(554, 131);
             panel2.TabIndex = 54;
             // 
             // panel7
@@ -480,9 +495,10 @@
             panel7.BackColor = Color.Ivory;
             panel7.Controls.Add(label8);
             panel7.Controls.Add(total_damaged_count);
-            panel7.Location = new Point(10, 9);
+            panel7.Location = new Point(11, 12);
+            panel7.Margin = new Padding(3, 4, 3, 4);
             panel7.Name = "panel7";
-            panel7.Size = new Size(462, 78);
+            panel7.Size = new Size(528, 104);
             panel7.TabIndex = 0;
             // 
             // label8
@@ -490,9 +506,9 @@
             label8.AutoSize = true;
             label8.Font = new Font("Palatino Linotype", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label8.ForeColor = Color.DarkOliveGreen;
-            label8.Location = new Point(24, 25);
+            label8.Location = new Point(27, 33);
             label8.Name = "label8";
-            label8.Size = new Size(176, 29);
+            label8.Size = new Size(227, 38);
             label8.TabIndex = 50;
             label8.Text = "Damaged Books";
             // 
@@ -502,10 +518,10 @@
             total_damaged_count.BackColor = Color.Transparent;
             total_damaged_count.Font = new Font("Palatino Linotype", 30F, FontStyle.Bold);
             total_damaged_count.ForeColor = Color.DarkOliveGreen;
-            total_damaged_count.Location = new Point(353, 12);
+            total_damaged_count.Location = new Point(403, 16);
             total_damaged_count.Name = "total_damaged_count";
             total_damaged_count.RightToLeft = RightToLeft.No;
-            total_damaged_count.Size = new Size(44, 55);
+            total_damaged_count.Size = new Size(54, 67);
             total_damaged_count.TabIndex = 51;
             total_damaged_count.Text = "0";
             total_damaged_count.TextAlign = ContentAlignment.MiddleCenter;
@@ -517,9 +533,8 @@
             pictureBox1.BorderStyle = BorderStyle.FixedSingle;
             pictureBox1.Dock = DockStyle.Top;
             pictureBox1.Location = new Point(0, 0);
-            pictureBox1.Margin = new Padding(3, 2, 3, 2);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(1514, 117);
+            pictureBox1.Size = new Size(1730, 155);
             pictureBox1.TabIndex = 59;
             pictureBox1.TabStop = false;
             // 
@@ -529,10 +544,9 @@
             panel8.BackColor = Color.DarkOliveGreen;
             panel8.BorderStyle = BorderStyle.FixedSingle;
             panel8.Controls.Add(label9);
-            panel8.Location = new Point(564, 362);
-            panel8.Margin = new Padding(3, 2, 3, 2);
+            panel8.Location = new Point(645, 483);
             panel8.Name = "panel8";
-            panel8.Size = new Size(930, 54);
+            panel8.Size = new Size(1063, 71);
             panel8.TabIndex = 68;
             // 
             // label9
@@ -541,9 +555,9 @@
             label9.AutoSize = true;
             label9.Font = new Font("Times New Roman", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label9.ForeColor = Color.Ivory;
-            label9.Location = new Point(17, 6);
+            label9.Location = new Point(19, 8);
             label9.Name = "label9";
-            label9.Size = new Size(193, 35);
+            label9.Size = new Size(235, 42);
             label9.TabIndex = 52;
             label9.Text = "Book Records";
             // 
@@ -553,10 +567,9 @@
             panel10.BackColor = Color.DarkOliveGreen;
             panel10.BorderStyle = BorderStyle.FixedSingle;
             panel10.Controls.Add(label14);
-            panel10.Location = new Point(564, 238);
-            panel10.Margin = new Padding(3, 2, 3, 2);
+            panel10.Location = new Point(645, 317);
             panel10.Name = "panel10";
-            panel10.Size = new Size(930, 54);
+            panel10.Size = new Size(1063, 71);
             panel10.TabIndex = 67;
             // 
             // label14
@@ -564,9 +577,9 @@
             label14.AutoSize = true;
             label14.Font = new Font("Times New Roman", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label14.ForeColor = Color.Ivory;
-            label14.Location = new Point(17, 7);
+            label14.Location = new Point(19, 9);
             label14.Name = "label14";
-            label14.Size = new Size(173, 35);
+            label14.Size = new Size(215, 42);
             label14.TabIndex = 52;
             label14.Text = "Search Book";
             // 
@@ -577,10 +590,9 @@
             panel11.BorderStyle = BorderStyle.FixedSingle;
             panel11.Controls.Add(SearchBox);
             panel11.ForeColor = Color.PaleGreen;
-            panel11.Location = new Point(564, 249);
-            panel11.Margin = new Padding(3, 2, 3, 2);
+            panel11.Location = new Point(645, 332);
             panel11.Name = "panel11";
-            panel11.Size = new Size(930, 104);
+            panel11.Size = new Size(1063, 138);
             panel11.TabIndex = 69;
             // 
             // SearchBox
@@ -588,9 +600,10 @@
             SearchBox.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             SearchBox.BorderStyle = BorderStyle.FixedSingle;
             SearchBox.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold);
-            SearchBox.Location = new Point(13, 52);
+            SearchBox.Location = new Point(15, 69);
+            SearchBox.Margin = new Padding(3, 4, 3, 4);
             SearchBox.Name = "SearchBox";
-            SearchBox.Size = new Size(900, 39);
+            SearchBox.Size = new Size(1028, 47);
             SearchBox.TabIndex = 50;
             // 
             // books_data
@@ -614,7 +627,7 @@
             dataGridViewCellStyle2.SelectionForeColor = Color.Honeydew;
             dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
             books_data.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
-            books_data.ColumnHeadersHeight = 25;
+            books_data.ColumnHeadersHeight = 40;
             books_data.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle3.BackColor = SystemColors.WindowFrame;
@@ -628,6 +641,7 @@
             books_data.Enabled = false;
             books_data.GridColor = Color.WhiteSmoke;
             books_data.Location = new Point(0, 0);
+            books_data.Margin = new Padding(3, 4, 3, 4);
             books_data.MultiSelect = false;
             books_data.Name = "books_data";
             books_data.ReadOnly = true;
@@ -651,7 +665,7 @@
             books_data.ShowCellToolTips = false;
             books_data.ShowEditingIcon = false;
             books_data.ShowRowErrors = false;
-            books_data.Size = new Size(928, 558);
+            books_data.Size = new Size(1061, 388);
             books_data.TabIndex = 66;
             // 
             // panel12
@@ -659,14 +673,15 @@
             panel12.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             panel12.BorderStyle = BorderStyle.FixedSingle;
             panel12.Controls.Add(books_data);
-            panel12.Location = new Point(564, 411);
+            panel12.Location = new Point(645, 548);
+            panel12.Margin = new Padding(3, 4, 3, 4);
             panel12.Name = "panel12";
-            panel12.Size = new Size(930, 560);
+            panel12.Size = new Size(1063, 390);
             panel12.TabIndex = 70;
             // 
             // ucBooks
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Beige;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
@@ -683,8 +698,9 @@
             Controls.Add(panel5);
             Controls.Add(panel3);
             Controls.Add(panel1);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "ucBooks";
-            Size = new Size(1514, 1041);
+            Size = new Size(1730, 1388);
             Load += ucBooks_Load;
             panel1.ResumeLayout(false);
             panel1.PerformLayout();

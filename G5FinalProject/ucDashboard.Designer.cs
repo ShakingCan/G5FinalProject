@@ -28,6 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ucDashboard));
             label1 = new Label();
             panel1 = new Panel();
@@ -73,15 +75,15 @@
             // 
             // Totalbookscountlbl
             // 
-            Totalbookscountlbl.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            Totalbookscountlbl.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             Totalbookscountlbl.AutoSize = true;
             Totalbookscountlbl.Font = new Font("Segoe UI", 28.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Totalbookscountlbl.ForeColor = Color.DarkOliveGreen;
             Totalbookscountlbl.Location = new Point(319, 169);
             Totalbookscountlbl.Name = "Totalbookscountlbl";
-            Totalbookscountlbl.Size = new Size(159, 62);
+            Totalbookscountlbl.Size = new Size(54, 62);
             Totalbookscountlbl.TabIndex = 1;
-            Totalbookscountlbl.Text = "Count";
+            Totalbookscountlbl.Text = "0";
             Totalbookscountlbl.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // panel2
@@ -96,12 +98,34 @@
             // 
             // Recentbooklist
             // 
+            Recentbooklist.BackgroundColor = Color.Ivory;
+            Recentbooklist.BorderStyle = BorderStyle.None;
+            Recentbooklist.CellBorderStyle = DataGridViewCellBorderStyle.SingleVertical;
+            Recentbooklist.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = Color.Ivory;
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle1.ForeColor = Color.DarkOliveGreen;
+            dataGridViewCellStyle1.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            Recentbooklist.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             Recentbooklist.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            Recentbooklist.Location = new Point(21, 90);
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = SystemColors.Window;
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle2.ForeColor = SystemColors.ControlText;
+            dataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            Recentbooklist.DefaultCellStyle = dataGridViewCellStyle2;
+            Recentbooklist.Location = new Point(0, 65);
             Recentbooklist.Margin = new Padding(3, 4, 3, 4);
             Recentbooklist.Name = "Recentbooklist";
+            Recentbooklist.RowHeadersVisible = false;
             Recentbooklist.RowHeadersWidth = 51;
-            Recentbooklist.Size = new Size(648, 247);
+            Recentbooklist.ShowCellErrors = false;
+            Recentbooklist.Size = new Size(700, 295);
             Recentbooklist.TabIndex = 2;
             // 
             // recentlyaddedcount
