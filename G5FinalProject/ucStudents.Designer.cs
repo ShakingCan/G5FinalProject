@@ -520,7 +520,7 @@
             Controls.Add(panel2);
             Margin = new Padding(3, 4, 3, 4);
             Name = "ucStudents";
-            Size = new Size(1484, 982);
+            Size = new Size(1484, 1030);
             Load += ucStudents_Load;
             ((System.ComponentModel.ISupportInitialize)Studentlistview).EndInit();
             panel2.ResumeLayout(false);
