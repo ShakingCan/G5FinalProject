@@ -28,6 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ucStudents));
             Zipcodebox = new TextBox();
             Provincebox = new TextBox();
@@ -281,18 +283,41 @@
             // 
             // Studentlistview
             // 
+            Studentlistview.BackgroundColor = Color.Ivory;
+            Studentlistview.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = Color.White;
+            dataGridViewCellStyle1.Font = new Font("Palatino Linotype", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle1.ForeColor = Color.DarkOliveGreen;
+            dataGridViewCellStyle1.SelectionBackColor = Color.White;
+            dataGridViewCellStyle1.SelectionForeColor = Color.DarkOliveGreen;
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            Studentlistview.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             Studentlistview.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            Studentlistview.Location = new Point(34, 133);
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = SystemColors.Window;
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle2.ForeColor = Color.DarkOliveGreen;
+            dataGridViewCellStyle2.SelectionBackColor = Color.White;
+            dataGridViewCellStyle2.SelectionForeColor = Color.DarkOliveGreen;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            Studentlistview.DefaultCellStyle = dataGridViewCellStyle2;
+            Studentlistview.EnableHeadersVisualStyles = false;
+            Studentlistview.Location = new Point(-1, 67);
             Studentlistview.Margin = new Padding(3, 4, 3, 4);
             Studentlistview.Name = "Studentlistview";
             Studentlistview.RowHeadersWidth = 51;
-            Studentlistview.Size = new Size(743, 340);
+            Studentlistview.ShowCellErrors = false;
+            Studentlistview.ShowCellToolTips = false;
+            Studentlistview.ShowEditingIcon = false;
+            Studentlistview.ShowRowErrors = false;
+            Studentlistview.Size = new Size(826, 403);
             Studentlistview.TabIndex = 41;
             // 
             // textBox1
             // 
             textBox1.Font = new Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox1.Location = new Point(34, 82);
+            textBox1.Location = new Point(26, 496);
             textBox1.Margin = new Padding(3, 4, 3, 4);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(114, 38);
@@ -346,7 +371,7 @@
             button1.FlatStyle = FlatStyle.Flat;
             button1.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button1.ForeColor = Color.DarkOliveGreen;
-            button1.Location = new Point(34, 495);
+            button1.Location = new Point(658, 493);
             button1.Margin = new Padding(3, 4, 3, 4);
             button1.Name = "button1";
             button1.Size = new Size(131, 41);

@@ -8,7 +8,7 @@ namespace G5FinalProject
     {
         private String Title;
         private String Briefdescription;
-        private int ISBN;
+        private long ISBN;
         private String Category;
         private String Author;
         private int Availablecopies;
@@ -16,7 +16,7 @@ namespace G5FinalProject
 
         public String TITLE { get => Title; set => Title = value; }
         public String BRIEFDESCRIPTION { get => Briefdescription; set => Briefdescription = value; }
-        public int ISBN1 { get => ISBN; set => ISBN = value; }
+        public long ISBN1 { get => ISBN; set => ISBN = value; }
         public String CATEGORY { get => Category; set => Category = value; }
         public String AUTHOR { get => Author; set => Author = value; }
         public int AVAILABLECOPIES { get => Availablecopies; set => Availablecopies = value; }

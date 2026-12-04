@@ -7,7 +7,7 @@ namespace G5FinalProject
 {
     internal class DBConnection
     {
-        public static string connectionString = "Data Source=DESKTOP-3UB02P4;Initial Catalog=LmsDB;Integrated Security=True;Persist Security Info=False;Pooling=False;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=True;Application Name=\"SQL Server Management Studio\";Command Timeout=0";
+        public static string connectionString = "Data Source=DESKTOP-K0HOPRM;Initial Catalog=LmsDBBackup;Integrated Security=True;Persist Security Info=False;Pooling=False;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=True;";
 
     }
 }

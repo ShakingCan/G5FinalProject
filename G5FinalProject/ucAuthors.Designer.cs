@@ -79,6 +79,7 @@
             Lastnamebox.Name = "Lastnamebox";
             Lastnamebox.Size = new Size(293, 47);
             Lastnamebox.TabIndex = 40;
+            Lastnamebox.TextChanged += Lastnamebox_TextChanged;
             // 
             // Middlenamebox
             // 

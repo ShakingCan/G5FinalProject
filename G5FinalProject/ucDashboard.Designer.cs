@@ -98,13 +98,13 @@
             // 
             // Recentbooklist
             // 
-            Recentbooklist.BackgroundColor = Color.Ivory;
+            Recentbooklist.BackgroundColor = Color.WhiteSmoke;
             Recentbooklist.BorderStyle = BorderStyle.None;
             Recentbooklist.CellBorderStyle = DataGridViewCellBorderStyle.SingleVertical;
             Recentbooklist.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
             dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = Color.Ivory;
-            dataGridViewCellStyle1.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle1.BackColor = Color.White;
+            dataGridViewCellStyle1.Font = new Font("Palatino Linotype", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             dataGridViewCellStyle1.ForeColor = Color.DarkOliveGreen;
             dataGridViewCellStyle1.SelectionBackColor = SystemColors.Highlight;
             dataGridViewCellStyle1.SelectionForeColor = SystemColors.HighlightText;
@@ -112,13 +112,15 @@
             Recentbooklist.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             Recentbooklist.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = SystemColors.Window;
+            dataGridViewCellStyle2.BackColor = Color.White;
             dataGridViewCellStyle2.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             dataGridViewCellStyle2.ForeColor = SystemColors.ControlText;
             dataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight;
             dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
             dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
             Recentbooklist.DefaultCellStyle = dataGridViewCellStyle2;
+            Recentbooklist.EnableHeadersVisualStyles = false;
+            Recentbooklist.GridColor = Color.Ivory;
             Recentbooklist.Location = new Point(0, 65);
             Recentbooklist.Margin = new Padding(3, 4, 3, 4);
             Recentbooklist.Name = "Recentbooklist";

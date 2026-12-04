@@ -95,11 +95,11 @@ namespace G5FinalProject
                     bISBN = dt.AsEnumerable()
                        .Select(row => new Books
                        {
-                           ISBN1 = row.Field<int>("ISBN")
+                           ISBN1 = row.Field<long>("ISBN")
 
                        })
                     .ToList();
-                    ISBN = bISBN.Select(s => s.ISBN1).ToList();
+                    List<long> ISBN = new List<long>();
 
                 }
                 conn.Close();
@@ -243,6 +243,16 @@ namespace G5FinalProject
         }
 
         private void EditPanel_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void Remarksbox_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void BorrowRecordView_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
 
         }

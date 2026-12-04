@@ -102,12 +102,12 @@ namespace G5FinalProject
 
 
                     MessageBox.Show("Author successfully added to the list");
-                    LoadData(); 
+                    LoadData();
                 }
-                else if(Dateofbirthpicker.Value.Date > DateTime.Today || Dateofbirthpicker.Value.Date >= DateTime.Today.AddYears(-5))
+                else if (Dateofbirthpicker.Value.Date > DateTime.Today || Dateofbirthpicker.Value.Date >= DateTime.Today.AddYears(-5))
                 {
-                    MessageBox.Show("Please select a valid date of birth","Error",MessageBoxButtons.OK, MessageBoxIcon.Error);
-                   
+                    MessageBox.Show("Please select a valid date of birth", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
                 }
                 else
                 {
@@ -147,7 +147,7 @@ namespace G5FinalProject
             Authorlistview.ColumnHeadersDefaultCellStyle.SelectionForeColor =
                 Color.MintCream;
             Authorlistview.ColumnHeadersDefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleCenter;
-        
+
 
 
         }
@@ -188,6 +188,11 @@ namespace G5FinalProject
         }
 
         private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Lastnamebox_TextChanged(object sender, EventArgs e)
         {
 
         }
