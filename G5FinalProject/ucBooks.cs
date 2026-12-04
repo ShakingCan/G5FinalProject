@@ -48,7 +48,7 @@ namespace G5FinalProject
                 }
                 conn.Close();
             }
-            string load2Query = @"SELECT COUNT(*) FROM Books WHERE AvailableCopies = 0;";
+            string load2Query = @"SELECT COUNT(*) FROM Books WHERE AvailCopies = 0;";
             using (SqlConnection conn = new SqlConnection(DBConnection.connectionString))
             {
                 conn.Open();
@@ -110,7 +110,7 @@ namespace G5FinalProject
 
         public void LoadData()
         {
-            string loadQuery = @"SELECT ISBN, Title, Description, Category, Author, AvailableCopies AS 'Avl Copies', Status, DateAdded FROM Books;";
+            string loadQuery = @"SELECT ISBN, Title, Description, Category, Author, AvailCopies AS 'Avl Copies', Status, DateAdded FROM Books;";
             string loadCategories = @"SELECT * FROM Category";
             string loadAuthors = @"SELECT * FROM Author";
             books_data.ClearSelection();
@@ -172,8 +172,8 @@ namespace G5FinalProject
             {
                 conn.Open();
 
-                string insertQuery = @"INSERT INTO Books (Title, Description, ISBN, Category, Author, AvailableCopies, Status,DateAdded) 
-                                      VALUES (@Title, @Description, @ISBN, @Category, @Author, @AvailableCopies, @Status, @DateAdded);";
+                string insertQuery = @"INSERT INTO Books (Title, Description, ISBN, Category, Author, AvailCopies, Status,DateAdded) 
+                                      VALUES (@Title, @Description, @ISBN, @Category, @Author, @AvailCopies, @Status, @DateAdded);";
                 using (SqlCommand cmd = new SqlCommand(insertQuery, conn))
                 {
                     try
@@ -265,14 +265,14 @@ namespace G5FinalProject
         private void SearchBox_TextChanged(object sender, EventArgs e)
         {
             string query = @"
-            SELECT ISBN, Title, Description, Category, Author, AvailableCopies AS 'Avl Copies', Status, DateAdded FROM Books
+            SELECT ISBN, Title, Description, Category, Author, AvailCopies AS 'Avl Copies', Status, DateAdded FROM Books
         WHERE
             CAST(ISBN AS VARCHAR(50)) LIKE @Search
             OR Title LIKE @Search
             OR Description LIKE @Search
             OR Category LIKE @Search
             OR Author LIKE @Search
-            OR AvailableCopies LIKE @Search
+            OR AvailCopies LIKE @Search
             OR Status LIKE @Search
             OR DateAdded LIKE @Search";
 

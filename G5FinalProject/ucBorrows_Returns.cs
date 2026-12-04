@@ -95,11 +95,11 @@ namespace G5FinalProject
                     bISBN = dt.AsEnumerable()
                        .Select(row => new Books
                        {
-                           ISBN1 = row.Field<long>("ISBN")
+                           ISBNAccessor = row.Field<int>("ISBN")
 
                        })
                     .ToList();
-                    List<long> ISBN = new List<long>();
+                    ISBN = bISBN.Select(b => b.ISBNAccessor).ToList();
 
                 }
                 conn.Close();

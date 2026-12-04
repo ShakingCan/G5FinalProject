@@ -8,7 +8,7 @@ namespace G5FinalProject
     {
         private String Title;
         private String Briefdescription;
-        private long ISBN;
+        private int ISBN;
         private String Category;
         private String Author;
         private int Availablecopies;
@@ -16,7 +16,7 @@ namespace G5FinalProject
 
         public String TITLE { get => Title; set => Title = value; }
         public String BRIEFDESCRIPTION { get => Briefdescription; set => Briefdescription = value; }
-        public long ISBN1 { get => ISBN; set => ISBN = value; }
+        public int ISBNAccessor { get => ISBN; set => ISBN = value; }
         public String CATEGORY { get => Category; set => Category = value; }
         public String AUTHOR { get => Author; set => Author = value; }
         public int AVAILABLECOPIES { get => Availablecopies; set => Availablecopies = value; }
@@ -28,7 +28,7 @@ namespace G5FinalProject
         {
             TITLE = "";
             BRIEFDESCRIPTION = "";
-            ISBN1 = 0;
+            ISBNAccessor = 0;
             CATEGORY = "";
             AUTHOR = "";
             AVAILABLECOPIES = 0;
@@ -36,7 +36,7 @@ namespace G5FinalProject
         }
         public Books(int isbn)
         {
-            ISBN1 = isbn;
+            ISBNAccessor = isbn;
 
         }
 
@@ -46,7 +46,7 @@ namespace G5FinalProject
                 
             TITLE = title;
             BRIEFDESCRIPTION = briefdescription;
-            ISBN1 = isbn;
+            ISBNAccessor = isbn;
             CATEGORY = category;
             AUTHOR = author;
             AVAILABLECOPIES = availablecopies;
