@@ -52,8 +52,6 @@
             panel1 = new Panel();
             panel9 = new Panel();
             label15 = new Label();
-            button2 = new Button();
-            button1 = new Button();
             panel3 = new Panel();
             panel4 = new Panel();
             label10 = new Label();
@@ -226,7 +224,7 @@
             Addbtn.FlatStyle = FlatStyle.Flat;
             Addbtn.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold);
             Addbtn.ForeColor = Color.Ivory;
-            Addbtn.Location = new Point(257, 531);
+            Addbtn.Location = new Point(413, 538);
             Addbtn.Margin = new Padding(3, 4, 3, 4);
             Addbtn.Name = "Addbtn";
             Addbtn.Size = new Size(152, 42);
@@ -282,8 +280,6 @@
             panel1.BackColor = Color.Ivory;
             panel1.BorderStyle = BorderStyle.FixedSingle;
             panel1.Controls.Add(panel9);
-            panel1.Controls.Add(button2);
-            panel1.Controls.Add(button1);
             panel1.Controls.Add(author_cbox);
             panel1.Controls.Add(category_cbox);
             panel1.Controls.Add(status_cbox);
@@ -328,36 +324,6 @@
             label15.Size = new Size(172, 42);
             label15.TabIndex = 52;
             label15.Text = "Book Info";
-            // 
-            // button2
-            // 
-            button2.BackColor = Color.DarkOliveGreen;
-            button2.FlatAppearance.BorderSize = 2;
-            button2.FlatStyle = FlatStyle.Flat;
-            button2.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold);
-            button2.ForeColor = Color.Ivory;
-            button2.Location = new Point(99, 531);
-            button2.Margin = new Padding(3, 4, 3, 4);
-            button2.Name = "button2";
-            button2.Size = new Size(152, 42);
-            button2.TabIndex = 51;
-            button2.Text = "Delete";
-            button2.UseVisualStyleBackColor = false;
-            // 
-            // button1
-            // 
-            button1.BackColor = Color.DarkOliveGreen;
-            button1.FlatAppearance.BorderSize = 2;
-            button1.FlatStyle = FlatStyle.Flat;
-            button1.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold);
-            button1.ForeColor = Color.Ivory;
-            button1.Location = new Point(415, 531);
-            button1.Margin = new Padding(3, 4, 3, 4);
-            button1.Name = "button1";
-            button1.Size = new Size(152, 42);
-            button1.TabIndex = 50;
-            button1.Text = "Edit";
-            button1.UseVisualStyleBackColor = false;
             // 
             // panel3
             // 
@@ -752,8 +718,6 @@
         private Panel panel6;
         private Label total_copies_count;
         private Label label12;
-        private Button button2;
-        private Button button1;
         private Label label11;
         private Label label13;
         private Panel panel2;

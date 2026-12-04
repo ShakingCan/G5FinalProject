@@ -58,7 +58,6 @@
             dateTimePicker1 = new DateTimePicker();
             label10 = new Label();
             Genderbox = new ComboBox();
-            button1 = new Button();
             panel2 = new Panel();
             panel3 = new Panel();
             label13 = new Label();
@@ -303,7 +302,7 @@
             dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
             Studentlistview.DefaultCellStyle = dataGridViewCellStyle2;
             Studentlistview.EnableHeadersVisualStyles = false;
-            Studentlistview.Location = new Point(-1, 67);
+            Studentlistview.Location = new Point(-1, 65);
             Studentlistview.Margin = new Padding(3, 4, 3, 4);
             Studentlistview.Name = "Studentlistview";
             Studentlistview.RowHeadersWidth = 51;
@@ -311,17 +310,18 @@
             Studentlistview.ShowCellToolTips = false;
             Studentlistview.ShowEditingIcon = false;
             Studentlistview.ShowRowErrors = false;
-            Studentlistview.Size = new Size(826, 403);
+            Studentlistview.Size = new Size(826, 671);
             Studentlistview.TabIndex = 41;
             // 
             // textBox1
             // 
             textBox1.Font = new Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox1.Location = new Point(26, 496);
+            textBox1.Location = new Point(235, 14);
             textBox1.Margin = new Padding(3, 4, 3, 4);
             textBox1.Name = "textBox1";
-            textBox1.Size = new Size(114, 38);
+            textBox1.Size = new Size(573, 38);
             textBox1.TabIndex = 42;
+            textBox1.Text = "Search Student...";
             textBox1.TextChanged += textBox1_TextChanged;
             // 
             // label9
@@ -363,22 +363,6 @@
             Genderbox.Name = "Genderbox";
             Genderbox.Size = new Size(138, 36);
             Genderbox.TabIndex = 46;
-            // 
-            // button1
-            // 
-            button1.BackColor = Color.YellowGreen;
-            button1.FlatAppearance.BorderSize = 3;
-            button1.FlatStyle = FlatStyle.Flat;
-            button1.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button1.ForeColor = Color.DarkOliveGreen;
-            button1.Location = new Point(658, 493);
-            button1.Margin = new Padding(3, 4, 3, 4);
-            button1.Name = "button1";
-            button1.Size = new Size(131, 41);
-            button1.TabIndex = 47;
-            button1.Text = "Refresh";
-            button1.UseVisualStyleBackColor = false;
-            button1.Click += button1_Click;
             // 
             // panel2
             // 
@@ -460,14 +444,12 @@
             panel4.BorderStyle = BorderStyle.FixedSingle;
             panel4.Controls.Add(panel5);
             panel4.Controls.Add(Totalbookscountlbl);
-            panel4.Controls.Add(textBox1);
             panel4.Controls.Add(Studentlistview);
-            panel4.Controls.Add(button1);
             panel4.ForeColor = Color.DarkOliveGreen;
             panel4.Location = new Point(626, 185);
             panel4.Margin = new Padding(3, 4, 3, 4);
             panel4.Name = "panel4";
-            panel4.Size = new Size(826, 555);
+            panel4.Size = new Size(826, 737);
             panel4.TabIndex = 63;
             // 
             // panel5
@@ -475,9 +457,10 @@
             panel5.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             panel5.BackColor = Color.DarkOliveGreen;
             panel5.Controls.Add(label26);
+            panel5.Controls.Add(textBox1);
             panel5.Location = new Point(-2, 0);
             panel5.Name = "panel5";
-            panel5.Size = new Size(826, 67);
+            panel5.Size = new Size(826, 66);
             panel5.TabIndex = 48;
             // 
             // label26
@@ -590,7 +573,6 @@
         private DateTimePicker dateTimePicker1;
         private Label label10;
         private ComboBox Genderbox;
-        private Button button1;
         private Panel panel2;
         private Panel panel3;
         private Label label13;

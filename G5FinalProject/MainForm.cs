@@ -110,12 +110,17 @@ namespace G5FinalProject
         private void logout_btn_Click(object sender, EventArgs e)
         {
             DialogResult = MessageBox.Show("Are you sure you want to log out?", "Warning", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
-            if(DialogResult == DialogResult.Yes)
+            if (DialogResult == DialogResult.Yes)
             {
                 Application.Restart();
-              
+
             }
-            
+
+        }
+
+        private void panel3_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

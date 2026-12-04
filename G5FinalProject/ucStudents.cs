@@ -156,7 +156,7 @@ namespace G5FinalProject
                 return;
             }
 
-
+            LoadData();
         }
 
         private void textBox1_TextChanged(object sender, EventArgs e)
@@ -181,6 +181,7 @@ namespace G5FinalProject
 
         private void button1_Click(object sender, EventArgs e)
         {
+            
             Studentlistview.DataSource = null;
             Studentlistview.DataSource = proxySearch;
             AdjustView();
